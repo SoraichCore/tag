@@ -1,0 +1,8 @@
+{
+  "name": "Phoebe",
+  "HeadIcon": "../assets/phoebe/head.webp",
+  "FullBody": "../assets/phoebe/fullbody.webp",
+  "Banner": "../assets/phoebe/banner.webp",
+  "AltBanner": "../assets/phoebe/alt-banner.webp",
+  "CardPortrait": "../assets/phoebe/card-portrait.webp"
+}
