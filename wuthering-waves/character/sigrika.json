@@ -1,0 +1,8 @@
+{
+  "name": "Sigrika",
+  "HeadIcon": "../assets/sigrika/head.webp",
+  "FullBody": "../assets/sigrika/fullbody.webp",
+  "Banner": "../assets/sigrika/banner.webp",
+  "AltBanner": "../assets/sigrika/alt-banner.webp",
+  "CardPortrait": "../assets/sigrika/card-portrait.webp"
+}

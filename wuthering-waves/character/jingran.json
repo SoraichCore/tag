@@ -1,0 +1,8 @@
+{
+  "name": "Jingran",
+  "HeadIcon": "../assets/jingran/head.webp",
+  "FullBody": "../assets/jingran/fullbody.webp",
+  "Banner": "../assets/jingran/banner.webp",
+  "AltBanner": "../assets/jingran/alt-banner.webp",
+  "CardPortrait": "../assets/jingran/card-portrait.webp"
+}

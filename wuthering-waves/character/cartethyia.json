@@ -1,0 +1,8 @@
+{
+  "name": "Cartethyia",
+  "HeadIcon": "../assets/cartethyia/head.webp",
+  "FullBody": "../assets/cartethyia/fullbody.webp",
+  "Banner": "../assets/cartethyia/banner.webp",
+  "AltBanner": "../assets/cartethyia/alt-banner.webp",
+  "CardPortrait": "../assets/cartethyia/card-portrait.webp"
+}

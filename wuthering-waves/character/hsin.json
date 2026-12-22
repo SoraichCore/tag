@@ -1,0 +1,8 @@
+{
+  "name": "Hsin",
+  "HeadIcon": "../assets/hsin/head.webp",
+  "FullBody": "../assets/hsin/fullbody.webp",
+  "Banner": "../assets/hsin/banner.webp",
+  "AltBanner": "../assets/hsin/alt-banner.webp",
+  "CardPortrait": "../assets/hsin/card-portrait.webp"
+}

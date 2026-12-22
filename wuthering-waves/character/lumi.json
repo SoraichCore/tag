@@ -1,0 +1,7 @@
+{
+  "name": "Lumi",
+  "HeadIcon": "../assets/lumi/head.webp",
+  "FullBody": "../assets/lumi/fullbody.webp",
+  "Banner": "../assets/lumi/banner.webp",
+  "CardPortrait": "../assets/lumi/card-portrait.webp"
+}

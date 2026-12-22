@@ -1,0 +1,8 @@
+{
+  "name": "Lucilla",
+  "HeadIcon": "../assets/lucilla/head.webp",
+  "FullBody": "../assets/lucilla/fullbody.webp",
+  "Banner": "../assets/lucilla/banner.webp",
+  "AltBanner": "../assets/lucilla/alt-banner.webp",
+  "CardPortrait": "../assets/lucilla/card-portrait.webp"
+}

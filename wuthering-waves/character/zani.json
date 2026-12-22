@@ -1,0 +1,8 @@
+{
+  "name": "Zani",
+  "HeadIcon": "../assets/zani/head.webp",
+  "FullBody": "../assets/zani/fullbody.webp",
+  "Banner": "../assets/zani/banner.webp",
+  "AltBanner": "../assets/zani/alt-banner.webp",
+  "CardPortrait": "../assets/zani/card-portrait.webp"
+}

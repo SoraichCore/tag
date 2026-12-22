@@ -1,0 +1,8 @@
+{
+  "name": "Galbrena",
+  "HeadIcon": "../assets/galbrena/head.webp",
+  "FullBody": "../assets/galbrena/fullbody.webp",
+  "Banner": "../assets/galbrena/banner.webp",
+  "AltBanner": "../assets/galbrena/alt-banner.webp",
+  "CardPortrait": "../assets/galbrena/card-portrait.webp"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Hiyuki",
+  "HeadIcon": "../assets/hiyuki/head.webp",
+  "FullBody": "../assets/hiyuki/fullbody.webp",
+  "Banner": "../assets/hiyuki/banner.webp",
+  "AltBanner": "../assets/hiyuki/alt-banner.webp",
+  "CardPortrait": "../assets/hiyuki/card-portrait.webp"
+}

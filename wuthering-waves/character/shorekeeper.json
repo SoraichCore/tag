@@ -1,0 +1,7 @@
+{
+  "name": "Shorekeeper",
+  "HeadIcon": "../assets/shorekeeper/head.webp",
+  "FullBody": "../assets/shorekeeper/fullbody.webp",
+  "Banner": "../assets/shorekeeper/banner.webp",
+  "CardPortrait": "../assets/shorekeeper/card-portrait.webp"
+}

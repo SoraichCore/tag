@@ -1,0 +1,8 @@
+{
+  "name": "Lupa",
+  "HeadIcon": "../assets/lupa/head.webp",
+  "FullBody": "../assets/lupa/fullbody.webp",
+  "Banner": "../assets/lupa/banner.webp",
+  "AltBanner": "../assets/lupa/alt-banner.webp",
+  "CardPortrait": "../assets/lupa/card-portrait.webp"
+}

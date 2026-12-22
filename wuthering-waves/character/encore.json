@@ -1,0 +1,7 @@
+{
+  "name": "Encore",
+  "HeadIcon": "../assets/encore/head.webp",
+  "FullBody": "../assets/encore/fullbody.webp",
+  "Banner": "../assets/encore/banner.webp",
+  "CardPortrait": "../assets/encore/card-portrait.webp"
+}

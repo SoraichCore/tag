@@ -1,0 +1,7 @@
+{
+  "name": "Baizhi",
+  "HeadIcon": "../assets/baizhi/head.webp",
+  "FullBody": "../assets/baizhi/fullbody.webp",
+  "Banner": "../assets/baizhi/banner.webp",
+  "CardPortrait": "../assets/baizhi/card-portrait.webp"
+}

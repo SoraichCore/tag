@@ -1,0 +1,8 @@
+{
+  "name": "Iuno",
+  "HeadIcon": "../assets/iuno/head.webp",
+  "FullBody": "../assets/iuno/fullbody.webp",
+  "Banner": "../assets/iuno/banner.webp",
+  "AltBanner": "../assets/iuno/alt-banner.webp",
+  "CardPortrait": "../assets/iuno/card-portrait.webp"
+}

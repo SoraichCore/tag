@@ -1,0 +1,8 @@
+{
+  "name": "Suisui",
+  "HeadIcon": "../assets/suisui/head.webp",
+  "FullBody": "../assets/suisui/fullbody.webp",
+  "Banner": "../assets/suisui/banner.webp",
+  "AltBanner": "../assets/suisui/alt-banner.webp",
+  "CardPortrait": "../assets/suisui/card-portrait.webp"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Lucy",
+  "HeadIcon": "../assets/lucy/head.webp",
+  "FullBody": "../assets/lucy/fullbody.webp",
+  "CardPortrait": "../assets/lucy/card-portrait.webp"
+}

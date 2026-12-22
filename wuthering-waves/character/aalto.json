@@ -1,0 +1,6 @@
+{
+  "name": "Aalto",
+  "HeadIcon": "../assets/aalto/head.webp",
+  "FullBody": "../assets/aalto/fullbody.webp",
+  "CardPortrait": "../assets/aalto/card-portrait.webp"
+}

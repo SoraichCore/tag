@@ -1,0 +1,8 @@
+{
+  "name": "Aemeath",
+  "HeadIcon": "../assets/aemeath/head.webp",
+  "FullBody": "../assets/aemeath/fullbody.webp",
+  "Banner": "../assets/aemeath/banner.webp",
+  "AltBanner": "../assets/aemeath/alt-banner.webp",
+  "CardPortrait": "../assets/aemeath/card-portrait.webp"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Augusta",
+  "HeadIcon": "../assets/augusta/head.webp",
+  "FullBody": "../assets/augusta/fullbody.webp",
+  "Banner": "../assets/augusta/banner.webp",
+  "AltBanner": "../assets/augusta/alt-banner.webp",
+  "CardPortrait": "../assets/augusta/card-portrait.webp"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Lynae",
+  "HeadIcon": "../assets/lynae/head.webp",
+  "FullBody": "../assets/lynae/fullbody.webp",
+  "Banner": "../assets/lynae/banner.webp",
+  "AltBanner": "../assets/lynae/alt-banner.webp",
+  "CardPortrait": "../assets/lynae/card-portrait.webp"
+}

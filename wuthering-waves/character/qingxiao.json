@@ -1,0 +1,8 @@
+{
+  "name": "Qingxiao",
+  "HeadIcon": "../assets/qingxiao/head.webp",
+  "FullBody": "../assets/qingxiao/fullbody.webp",
+  "Banner": "../assets/qingxiao/banner.webp",
+  "AltBanner": "../assets/qingxiao/alt-banner.webp",
+  "CardPortrait": "../assets/qingxiao/card-portrait.webp"
+}

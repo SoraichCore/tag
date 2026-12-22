@@ -1,0 +1,7 @@
+{
+  "name": "Mortefi",
+  "HeadIcon": "../assets/mortefi/head.webp",
+  "FullBody": "../assets/mortefi/fullbody.webp",
+  "Banner": "../assets/mortefi/banner.webp",
+  "CardPortrait": "../assets/mortefi/card-portrait.webp"
+}

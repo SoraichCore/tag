@@ -1,0 +1,7 @@
+{
+  "name": "Roccia",
+  "HeadIcon": "../assets/roccia/head.webp",
+  "FullBody": "../assets/roccia/fullbody.webp",
+  "Banner": "../assets/roccia/banner.webp",
+  "CardPortrait": "../assets/roccia/card-portrait.webp"
+}

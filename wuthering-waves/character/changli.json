@@ -1,0 +1,7 @@
+{
+  "name": "Changli",
+  "HeadIcon": "../assets/changli/head.webp",
+  "FullBody": "../assets/changli/fullbody.webp",
+  "Banner": "../assets/changli/banner.webp",
+  "CardPortrait": "../assets/changli/card-portrait.webp"
+}

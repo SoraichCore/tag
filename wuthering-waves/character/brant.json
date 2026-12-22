@@ -1,0 +1,8 @@
+{
+  "name": "Brant",
+  "HeadIcon": "../assets/brant/head.webp",
+  "FullBody": "../assets/brant/fullbody.webp",
+  "Banner": "../assets/brant/banner.webp",
+  "AltBanner": "../assets/brant/alt-banner.webp",
+  "CardPortrait": "../assets/brant/card-portrait.webp"
+}

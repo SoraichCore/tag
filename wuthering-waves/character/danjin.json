@@ -1,0 +1,7 @@
+{
+  "name": "Danjin",
+  "HeadIcon": "../assets/danjin/head.webp",
+  "FullBody": "../assets/danjin/fullbody.webp",
+  "Banner": "../assets/danjin/banner.webp",
+  "CardPortrait": "../assets/danjin/card-portrait.webp"
+}

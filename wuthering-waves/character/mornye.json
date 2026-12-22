@@ -1,0 +1,8 @@
+{
+  "name": "Mornye",
+  "HeadIcon": "../assets/mornye/head.webp",
+  "FullBody": "../assets/mornye/fullbody.webp",
+  "Banner": "../assets/mornye/banner.webp",
+  "AltBanner": "../assets/mornye/alt-banner.webp",
+  "CardPortrait": "../assets/mornye/card-portrait.webp"
+}

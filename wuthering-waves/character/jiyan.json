@@ -1,0 +1,7 @@
+{
+  "name": "Jiyan",
+  "HeadIcon": "../assets/jiyan/head.webp",
+  "FullBody": "../assets/jiyan/fullbody.webp",
+  "Banner": "../assets/jiyan/banner.webp",
+  "CardPortrait": "../assets/jiyan/card-portrait.webp"
+}

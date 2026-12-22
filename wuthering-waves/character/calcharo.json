@@ -1,0 +1,7 @@
+{
+  "name": "Calcharo",
+  "HeadIcon": "../assets/calcharo/head.webp",
+  "FullBody": "../assets/calcharo/fullbody.webp",
+  "Banner": "../assets/calcharo/banner.webp",
+  "CardPortrait": "../assets/calcharo/card-portrait.webp"
+}

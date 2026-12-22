@@ -1,0 +1,7 @@
+{
+  "name": "Verina",
+  "HeadIcon": "../assets/verina/head.webp",
+  "FullBody": "../assets/verina/fullbody.webp",
+  "Banner": "../assets/verina/banner.webp",
+  "CardPortrait": "../assets/verina/card-portrait.webp"
+}

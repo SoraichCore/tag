@@ -1,0 +1,8 @@
+{
+  "name": "Phrolova",
+  "HeadIcon": "../assets/phrolova/head.webp",
+  "FullBody": "../assets/phrolova/fullbody.webp",
+  "Banner": "../assets/phrolova/banner.webp",
+  "AltBanner": "../assets/phrolova/alt-banner.webp",
+  "CardPortrait": "../assets/phrolova/card-portrait.webp"
+}

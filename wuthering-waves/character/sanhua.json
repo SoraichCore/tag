@@ -1,0 +1,7 @@
+{
+  "name": "Sanhua",
+  "HeadIcon": "../assets/sanhua/head.webp",
+  "FullBody": "../assets/sanhua/fullbody.webp",
+  "Banner": "../assets/sanhua/banner.webp",
+  "CardPortrait": "../assets/sanhua/card-portrait.webp"
+}

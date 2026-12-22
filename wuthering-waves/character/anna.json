@@ -1,0 +1,7 @@
+{
+  "name": "Anna",
+  "HeadIcon": "../assets/anna/head.webp",
+  "Banner": "../assets/anna/banner.webp",
+  "AltBanner": "../assets/anna/alt-banner.webp",
+  "CardPortrait": "../assets/anna/card-portrait.webp"
+}

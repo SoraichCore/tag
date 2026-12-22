@@ -1,0 +1,8 @@
+{
+  "name": "Denia",
+  "HeadIcon": "../assets/denia/head.webp",
+  "FullBody": "../assets/denia/fullbody.webp",
+  "Banner": "../assets/denia/banner.webp",
+  "AltBanner": "../assets/denia/alt-banner.webp",
+  "CardPortrait": "../assets/denia/card-portrait.webp"
+}

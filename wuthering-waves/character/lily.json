@@ -1,0 +1,8 @@
+{
+  "name": "Lily",
+  "HeadIcon": "../assets/lily/head.webp",
+  "FullBody": "../assets/lily/fullbody.webp",
+  "Banner": "../assets/lily/banner.webp",
+  "AltBanner": "../assets/lily/alt-banner.webp",
+  "CardPortrait": "../assets/lily/card-portrait.webp"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Youhu",
+  "HeadIcon": "../assets/youhu/head.webp",
+  "FullBody": "../assets/youhu/fullbody.webp",
+  "Banner": "../assets/youhu/banner.webp",
+  "CardPortrait": "../assets/youhu/card-portrait.webp"
+}
