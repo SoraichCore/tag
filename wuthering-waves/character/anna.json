@@ -1,5 +1,10 @@
 {
   "name": "Anna",
+  "rarity": 5,
+  "element": "Fusion",
+  "weaponType": "Rectifier",
+  "gender": "Female",
+  "nation": "New Federation",
   "HeadIcon": "../assets/anna/head.webp",
   "Banner": "../assets/anna/banner.webp",
   "AltBanner": "../assets/anna/alt-banner.webp",
