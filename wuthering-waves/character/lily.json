@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Spectro",
   "weaponType": "Pistols",
-  "weaponName": "no data yet",
+  "weaponName": "Lullaby",
   "stats": [],
   "roleTags": [
     "Support and Healer",
@@ -54,5 +54,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/weapon.webp"
 }

@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Glacio",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Frostburn",
   "stats": [
     {
       "level": 1,
@@ -168,5 +168,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/weapon.webp"
 }

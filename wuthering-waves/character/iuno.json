@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Aero",
   "weaponType": "Gauntlets",
-  "weaponName": "no data yet",
+  "weaponName": "Moongazer's Sigil",
   "stats": [
     {
       "level": 1,
@@ -168,5 +168,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/weapon.webp"
 }

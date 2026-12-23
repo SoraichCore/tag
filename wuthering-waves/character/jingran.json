@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Fusion",
   "weaponType": "Broadblade",
-  "weaponName": "no data yet",
+  "weaponName": "Thousandfold Deliverance",
   "stats": [],
   "roleTags": [
     "Main Damage Dealer",
@@ -53,5 +53,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/weapon.webp"
 }

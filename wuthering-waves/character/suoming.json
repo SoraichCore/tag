@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Electro",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Unspoken Rue",
   "stats": [
     {
       "level": 1,
@@ -169,5 +169,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/weapon.webp"
 }

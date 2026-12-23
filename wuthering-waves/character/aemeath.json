@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Fusion",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Everbright Polestar",
   "stats": [
     {
       "level": 1,
@@ -169,5 +169,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/weapon.webp"
 }

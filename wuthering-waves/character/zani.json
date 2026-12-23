@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Spectro",
   "weaponType": "Gauntlets",
-  "weaponName": "no data yet",
+  "weaponName": "Blazing Justice",
   "stats": [
     {
       "level": 1,
@@ -168,5 +168,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/zani/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/zani/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/zani/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/zani/weapon.webp"
 }

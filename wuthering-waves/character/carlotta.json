@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Glacio",
   "weaponType": "Pistols",
-  "weaponName": "no data yet",
+  "weaponName": "The Last Dance",
   "stats": [
     {
       "level": 1,
@@ -166,5 +166,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/carlotta/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/carlotta/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/carlotta/weapon.webp"
 }

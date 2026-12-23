@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Aero",
   "weaponType": "Pistols",
-  "weaponName": "no data yet",
+  "weaponName": "Woodland Aria",
   "stats": [
     {
       "level": 1,
@@ -167,5 +167,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/weapon.webp"
 }

@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Glacio",
   "weaponType": "Rectifier",
-  "weaponName": "no data yet",
+  "weaponName": "Firstlight's Herald",
   "stats": [
     {
       "level": 1,
@@ -167,5 +167,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/weapon.webp"
 }

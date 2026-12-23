@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Glacio",
   "weaponType": "Rectifier",
-  "weaponName": "no data yet",
+  "weaponName": "Freeze Frame",
   "stats": [],
   "roleTags": [
     "Concerto Efficiency",
@@ -56,5 +56,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/weapon.webp"
 }

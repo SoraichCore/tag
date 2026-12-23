@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Spectro",
   "weaponType": "Rectifier",
-  "weaponName": "no data yet",
+  "weaponName": "Stellar Symphony",
   "stats": [
     {
       "level": 1,
@@ -167,5 +167,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/shorekeeper/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/shorekeeper/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/shorekeeper/weapon.webp"
 }

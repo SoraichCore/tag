@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Spectro",
   "weaponType": "Pistols",
-  "weaponName": "no data yet",
+  "weaponName": "Spectrum Blaster",
   "stats": [
     {
       "level": 1,
@@ -171,5 +171,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/weapon.webp"
 }

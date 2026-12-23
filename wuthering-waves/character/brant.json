@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Fusion",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Unflickering Valor",
   "stats": [
     {
       "level": 1,
@@ -168,5 +168,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/weapon.webp"
 }

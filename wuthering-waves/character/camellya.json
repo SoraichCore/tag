@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Havoc",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Red Spring",
   "stats": [
     {
       "level": 1,
@@ -167,5 +167,5 @@
   "Banner": "no data yet",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/camellya/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/camellya/weapon.webp"
 }

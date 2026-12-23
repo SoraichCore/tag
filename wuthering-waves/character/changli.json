@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Fusion",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Blazing Brilliance",
   "stats": [
     {
       "level": 1,
@@ -168,5 +168,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/changli/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/changli/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/changli/weapon.webp"
 }

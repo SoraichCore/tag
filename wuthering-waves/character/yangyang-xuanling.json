@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Havoc",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Azure Oath",
   "stats": [
     {
       "level": 1,
@@ -168,5 +168,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/weapon.webp"
 }

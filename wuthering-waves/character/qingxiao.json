@@ -3,7 +3,7 @@
   "rarity": 5,
   "element": "Aero",
   "weaponType": "Sword",
-  "weaponName": "no data yet",
+  "weaponName": "Glint of Clouds",
   "stats": [
     {
       "level": 1,
@@ -166,5 +166,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/card-portrait.webp",
-  "weaponImage": "no data yet"
+  "weaponImage": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/weapon.webp"
 }
