@@ -1,5 +1,10 @@
 {
   "name": "Lucielle",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Pistols",
+  "gender": "Female",
+  "nation": "New Federation",
   "HeadIcon": "../assets/lucielle/head.webp",
   "Banner": "../assets/lucielle/banner.webp",
   "AltBanner": "../assets/lucielle/alt-banner.webp",
