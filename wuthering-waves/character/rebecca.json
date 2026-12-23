@@ -13,34 +13,32 @@
     "Hack Response"
   ],
   "lore": {
-    "Personality": {
-      "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory#Personality"
-    },
+    "Personality": "Rebecca was a very sharp-tongued young woman, and has a tendency to be extreme and unpredictable. She was often shown going all out in fights, sometimes even laughing manically. Nevertheless, Rebecca is loyal and does everything for the crew of Maine, including supporting newcomer David where she can.\n\nRebecca has feelings for David Martinez, as she mentions that she wasn't okay \"playing just friends,\" and sarcastically comments to Kiwi that perhaps she should change her appearance and attitude to seem more like David's girlfriend Lucy.\n\nDespite her apparent immaturity, she was rather perceptive, being the first to notice when David is beginning to suffer from cyberpsychosis. She also handles her romantic interest in David maturely, never violating his boundaries beyond flirting. Though jealous, she eventually gives up and helps him reunite with Lucy, noting the strength of their bond. She becomes the secondary muscle of the group following Maine and Dorio's passing, demonstrating her extreme skills with firearms and ability to survive in combat despite having relatively little cyberware.",
     "CharacterStories": [
       {
         "title": "Edgerunners",
         "unlock": "Intimacy Lv. 1",
-        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+        "story": "no data yet"
       },
       {
         "title": "A Diamond in the Sewer",
         "unlock": "Intimacy Lv. 2",
-        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+        "story": "no data yet"
       },
       {
         "title": "Love, Death & Chrome",
         "unlock": "Intimacy Lv. 3",
-        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+        "story": "no data yet"
       },
       {
         "title": "Let's Go, All the Way To the Top of Arasaka Tower",
         "unlock": "Intimacy Lv. 4",
-        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+        "story": "no data yet"
       },
       {
         "title": "Life in Limbo",
         "unlock": "Intimacy Lv. 5",
-        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+        "story": "no data yet"
       }
     ]
   },
