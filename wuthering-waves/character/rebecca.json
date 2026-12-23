@@ -6,6 +6,7 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
@@ -14,7 +15,38 @@
     "Tune Break Boost",
     "Hack Response"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Edgerunners",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+      },
+      {
+        "title": "A Diamond in the Sewer",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+      },
+      {
+        "title": "Love, Death & Chrome",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+      },
+      {
+        "title": "Let's Go, All the Way To the Top of Arasaka Tower",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+      },
+      {
+        "title": "Life in Limbo",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Rebecca/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Unknown",
   "nation": "Night City",

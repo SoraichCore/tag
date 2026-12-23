@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 912.0,
+      "atk": 30.0,
+      "def": 112.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2371.2,
+      "atk": 78.0,
+      "def": 286.72
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2980.42,
+      "atk": 99.9,
+      "def": 359.52
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4516.68,
+      "atk": 150.0,
+      "def": 544.32
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5116.32,
+      "atk": 173.4,
+      "def": 617.12
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5891.52,
+      "atk": 198.3,
+      "def": 710.08
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6502.56,
+      "atk": 221.4,
+      "def": 781.76
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7268.64,
+      "atk": 246.6,
+      "def": 873.6
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7877.86,
+      "atk": 268.2,
+      "def": 946.74
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8647.4,
+      "atk": 294.9,
+      "def": 1039.5
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9254.98,
+      "atk": 309.9,
+      "def": 1112.13
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10022.88,
+      "atk": 335.0,
+      "def": 1204.0
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10631.93,
+      "atk": 350.0,
+      "def": 1276.63
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11400.0,
+      "atk": 375.0,
+      "def": 1368.86
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
@@ -19,7 +133,11 @@
     "Resonance Skill Damage",
     "Electro Flare"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Rover/Backstory#Personality"
+    }
+  },
   "gender": "no data yet",
   "birthplace": "Homeland Civilization",
   "nation": "The Black Shores",

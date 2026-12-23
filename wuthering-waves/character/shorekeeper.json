@@ -6,13 +6,161 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 1337.0,
+      "atk": 23.0,
+      "def": 90.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 3476.2,
+      "atk": 59.8,
+      "def": 230.4
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4369.32,
+      "atk": 76.59,
+      "def": 288.9
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 6621.49,
+      "atk": 115.0,
+      "def": 437.4
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 7500.57,
+      "atk": 132.94,
+      "def": 495.9
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 8637.02,
+      "atk": 152.03,
+      "def": 570.6
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 9532.81,
+      "atk": 169.74,
+      "def": 628.2
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 10655.89,
+      "atk": 189.06,
+      "def": 702.0
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 11549.01,
+      "atk": 205.62,
+      "def": 760.77
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 12677.17,
+      "atk": 226.09,
+      "def": 835.31
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 13567.88,
+      "atk": 237.59,
+      "def": 893.67
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 14693.63,
+      "atk": 256.83,
+      "def": 967.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 15586.51,
+      "atk": 268.33,
+      "def": 1025.86
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 16712.5,
+      "atk": 287.5,
+      "def": 1099.98
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
     "Traction",
     "DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "The Shorekeeper's Birth",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory"
+      },
+      {
+        "title": "Beyond the Value of Life",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory"
+      },
+      {
+        "title": "Beyond the Endless Waiting",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory"
+      },
+      {
+        "title": "From the Beginning Till Now",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory"
+      },
+      {
+        "title": "The Shorekeeper's Rebirth",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Shorekeeper/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "The Black Shores",
   "nation": "The Black Shores",

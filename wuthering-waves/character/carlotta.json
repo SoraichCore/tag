@@ -6,12 +6,160 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 996.0,
+      "atk": 37.0,
+      "def": 98.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2589.6,
+      "atk": 96.2,
+      "def": 250.88
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3254.93,
+      "atk": 123.21,
+      "def": 314.58
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4932.69,
+      "atk": 185.0,
+      "def": 476.28
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5587.56,
+      "atk": 213.86,
+      "def": 539.98
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6434.16,
+      "atk": 244.57,
+      "def": 621.32
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7101.48,
+      "atk": 273.06,
+      "def": 684.04
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7938.12,
+      "atk": 304.14,
+      "def": 764.4
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8603.45,
+      "atk": 330.78,
+      "def": 828.39
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 9443.87,
+      "atk": 363.71,
+      "def": 909.56
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10107.41,
+      "atk": 382.21,
+      "def": 973.11
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10946.04,
+      "atk": 413.17,
+      "def": 1053.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11611.19,
+      "atk": 431.67,
+      "def": 1117.05
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 12450.0,
+      "atk": 462.5,
+      "def": 1197.76
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
     "Resonance Skill Damage"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Carlotta/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Carlotta/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Stakes and Art",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Carlotta/Backstory"
+      },
+      {
+        "title": "Past Overdue",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Carlotta/Backstory"
+      },
+      {
+        "title": "Ballroom Death of Dance",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Carlotta/Backstory"
+      },
+      {
+        "title": "In the Name of the Montellis",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Carlotta/Backstory"
+      },
+      {
+        "title": "In the Name of Carlotta",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Carlotta/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Ragunna",
   "nation": "Rinascita",

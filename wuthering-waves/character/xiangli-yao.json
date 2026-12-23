@@ -6,12 +6,160 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 850.0,
+      "atk": 34.0,
+      "def": 100.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2210.0,
+      "atk": 88.4,
+      "def": 256.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2777.8,
+      "atk": 113.22,
+      "def": 321.0
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4209.63,
+      "atk": 170.0,
+      "def": 486.0
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4768.5,
+      "atk": 196.52,
+      "def": 551.0
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5491.0,
+      "atk": 224.74,
+      "def": 634.0
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6060.5,
+      "atk": 250.92,
+      "def": 698.0
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6774.5,
+      "atk": 279.48,
+      "def": 780.0
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7342.3,
+      "atk": 303.96,
+      "def": 845.3
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8059.53,
+      "atk": 334.22,
+      "def": 928.13
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8625.8,
+      "atk": 351.22,
+      "def": 992.97
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9341.5,
+      "atk": 379.67,
+      "def": 1075.0
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9909.15,
+      "atk": 396.67,
+      "def": 1139.84
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10625.0,
+      "atk": 425.0,
+      "def": 1222.2
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
     "Resonance Liberation Damage"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "An Interview",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao/Backstory"
+      },
+      {
+        "title": "A Persuasion",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao/Backstory"
+      },
+      {
+        "title": "A Question",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao/Backstory"
+      },
+      {
+        "title": "A Ruin",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao/Backstory"
+      },
+      {
+        "title": "A Smile",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Xiangli_Yao/Backstory"
+      }
+    ]
+  },
   "gender": "Male",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

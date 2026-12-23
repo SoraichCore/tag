@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 824.0,
+      "atk": 37.0,
+      "def": 91.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2142.4,
+      "atk": 96.2,
+      "def": 232.96
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2692.83,
+      "atk": 123.21,
+      "def": 292.11
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4080.86,
+      "atk": 185.0,
+      "def": 442.26
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4622.64,
+      "atk": 213.86,
+      "def": 501.41
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5323.04,
+      "atk": 244.57,
+      "def": 576.94
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 5875.12,
+      "atk": 273.06,
+      "def": 635.18
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6567.28,
+      "atk": 304.14,
+      "def": 709.8
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7117.71,
+      "atk": 330.78,
+      "def": 769.22
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7813.0,
+      "atk": 363.71,
+      "def": 844.59
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8361.95,
+      "atk": 382.21,
+      "def": 903.6
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9055.76,
+      "atk": 413.17,
+      "def": 978.25
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9606.04,
+      "atk": 431.67,
+      "def": 1037.26
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10300.0,
+      "atk": 462.5,
+      "def": 1112.2
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
@@ -14,7 +128,41 @@
     "Electro Flare",
     "Coordinated Attack"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Hsin/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Hsin/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "The Idle Alleys",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Hsin/Backstory"
+      },
+      {
+        "title": "On Being Hsin",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Hsin/Backstory"
+      },
+      {
+        "title": "The Vale Not Far",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Hsin/Backstory"
+      },
+      {
+        "title": "Where Spring Stayed",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Hsin/Backstory"
+      },
+      {
+        "title": "Floating Lanterns, Hidden Wishes",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Hsin/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Unknown",
   "nation": "Huanglong",

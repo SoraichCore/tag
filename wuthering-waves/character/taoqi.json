@@ -6,13 +6,155 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 716.0,
+      "atk": 18.0,
+      "def": 128.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 1861.6,
+      "atk": 46.8,
+      "def": 327.68
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2339.89,
+      "atk": 59.94,
+      "def": 410.88
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3545.99,
+      "atk": 90.0,
+      "def": 622.08
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4016.76,
+      "atk": 104.04,
+      "def": 705.28
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4625.36,
+      "atk": 118.98,
+      "def": 811.52
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 5105.08,
+      "atk": 132.84,
+      "def": 893.44
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 5706.52,
+      "atk": 147.96,
+      "def": 998.4
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 6184.81,
+      "atk": 160.92,
+      "def": 1081.98
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 6788.97,
+      "atk": 176.94,
+      "def": 1188.0
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 7265.97,
+      "atk": 185.94,
+      "def": 1271.0
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 7868.84,
+      "atk": 201.0,
+      "def": 1376.0
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 8347.0,
+      "atk": 210.0,
+      "def": 1459.0
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 8950.0,
+      "atk": 225.0,
+      "def": 1564.42
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
     "Resonance Liberation Damage",
     "Resonance Skill DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "CharacterStories": [
+      {
+        "title": "Prisoner's Dilemma",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Taoqi/Backstory"
+      },
+      {
+        "title": "Taoqi's Tempo",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Taoqi/Backstory"
+      },
+      {
+        "title": "Taoqi's Time",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Taoqi/Backstory"
+      },
+      {
+        "title": "Reunion with Friends",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Taoqi/Backstory"
+      },
+      {
+        "title": "Work-life Balance",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Taoqi/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

@@ -6,13 +6,48 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
     "DMG Amplification",
     "Electro Flare"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Buling/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Buling/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "The Patroller and the Taoist",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Buling/Backstory"
+      },
+      {
+        "title": "The Way of Flexibility",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Buling/Backstory"
+      },
+      {
+        "title": "Peers of Different Sects",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Buling/Backstory"
+      },
+      {
+        "title": "Earthly Immortal, Heavenly Sheep",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Buling/Backstory"
+      },
+      {
+        "title": "Free Spirit in Travel",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Buling/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Huanglong",
   "nation": "The Black Shores",

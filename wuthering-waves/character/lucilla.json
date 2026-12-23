@@ -6,6 +6,7 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
@@ -14,7 +15,41 @@
     "Glacio Chafe",
     "Echo Skill DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lucilla/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lucilla/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Unsent Letter from Home",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucilla/Backstory"
+      },
+      {
+        "title": "Surveillance Master Tape",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucilla/Backstory"
+      },
+      {
+        "title": "A Letter from School",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucilla/Backstory"
+      },
+      {
+        "title": "Exploration Note",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucilla/Backstory"
+      },
+      {
+        "title": "Within Pitch Black",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucilla/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "New Federation",
   "nation": "Lahai-Roi",

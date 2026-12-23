@@ -6,13 +6,158 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 680.0,
+      "atk": 27.0,
+      "def": 72.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 1768.0,
+      "atk": 70.2,
+      "def": 184.32
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2222.24,
+      "atk": 89.91,
+      "def": 231.12
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3367.7,
+      "atk": 135.0,
+      "def": 349.92
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 3814.8,
+      "atk": 156.06,
+      "def": 396.72
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4392.8,
+      "atk": 178.47,
+      "def": 456.48
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 4848.4,
+      "atk": 199.26,
+      "def": 502.56
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 5419.6,
+      "atk": 221.94,
+      "def": 561.6
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 5873.84,
+      "atk": 241.38,
+      "def": 608.62
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 6447.62,
+      "atk": 265.41,
+      "def": 668.25
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 6900.64,
+      "atk": 278.91,
+      "def": 714.94
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 7473.2,
+      "atk": 301.5,
+      "def": 774.0
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 7927.32,
+      "atk": 315.0,
+      "def": 820.69
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 8500.0,
+      "atk": 337.5,
+      "def": 879.98
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
     "Basic Attack Damage",
     "Resonance Skill DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lumi/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Mountain Memories",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lumi/Backstory"
+      },
+      {
+        "title": "Towards the Horizon",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lumi/Backstory"
+      },
+      {
+        "title": "Neon City",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lumi/Backstory"
+      },
+      {
+        "title": "Through Waters and Mountains",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lumi/Backstory"
+      },
+      {
+        "title": "On the Road",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lumi/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

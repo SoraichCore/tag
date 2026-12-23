@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 953.0,
+      "atk": 31.0,
+      "def": 97.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2477.8,
+      "atk": 80.6,
+      "def": 248.32
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3114.4,
+      "atk": 103.23,
+      "def": 311.37
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4719.73,
+      "atk": 155.0,
+      "def": 471.42
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5346.33,
+      "atk": 179.18,
+      "def": 534.47
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6156.38,
+      "atk": 204.91,
+      "def": 614.98
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6794.89,
+      "atk": 228.78,
+      "def": 677.06
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7595.41,
+      "atk": 254.82,
+      "def": 756.6
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8232.01,
+      "atk": 277.14,
+      "def": 819.94
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 9036.16,
+      "atk": 304.73,
+      "def": 900.28
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9671.04,
+      "atk": 320.23,
+      "def": 963.18
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10473.47,
+      "atk": 346.17,
+      "def": 1042.75
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11109.9,
+      "atk": 361.67,
+      "def": 1105.65
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11912.5,
+      "atk": 387.5,
+      "def": 1185.53
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
@@ -13,7 +127,41 @@
     "Fusion DMG Amplification",
     "Basic Attack DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lupa/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lupa/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Burning Inside",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lupa/Backstory"
+      },
+      {
+        "title": "Up On the Hill",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lupa/Backstory"
+      },
+      {
+        "title": "The Lone Wolf",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lupa/Backstory"
+      },
+      {
+        "title": "The Nameless",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lupa/Backstory"
+      },
+      {
+        "title": "Big Little Things",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lupa/Backstory"
+      }
+    ]
+  },
   "gender": "no data yet",
   "birthplace": "Rinascita",
   "nation": "Rinascita",

@@ -6,12 +6,47 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
     "Heavy Attack Damage"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Jingran/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Jingran/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Chapter I: To Be Continued",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Jingran/Backstory"
+      },
+      {
+        "title": "Chapter II: Adrift in Wind and Snow",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Jingran/Backstory"
+      },
+      {
+        "title": "Chapter III: Dream of No Return",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Jingran/Backstory"
+      },
+      {
+        "title": "Chapter IV: River, Moon, and Farewell",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Jingran/Backstory"
+      },
+      {
+        "title": "Undocumented Stories",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Jingran/Backstory"
+      }
+    ]
+  },
   "gender": "Male",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

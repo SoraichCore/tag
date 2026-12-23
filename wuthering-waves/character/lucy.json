@@ -6,6 +6,7 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
@@ -13,7 +14,38 @@
     "Basic Attack DMG Amplification",
     "Hack Response"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lucy/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Silhouettes Of the Past",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucy/Backstory"
+      },
+      {
+        "title": "Dream & the City of Dreams",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucy/Backstory"
+      },
+      {
+        "title": "When the Sandevistan Hits",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucy/Backstory"
+      },
+      {
+        "title": "My Moon My Man",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucy/Backstory"
+      },
+      {
+        "title": "So, Get Away",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lucy/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Unknown",
   "nation": "Night City",

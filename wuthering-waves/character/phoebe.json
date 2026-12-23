@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 866.0,
+      "atk": 33.0,
+      "def": 103.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2251.6,
+      "atk": 85.8,
+      "def": 263.68
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2830.09,
+      "atk": 109.89,
+      "def": 330.63
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4288.87,
+      "atk": 165.0,
+      "def": 500.58
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4858.26,
+      "atk": 190.74,
+      "def": 567.53
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5594.36,
+      "atk": 218.13,
+      "def": 653.02
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6174.58,
+      "atk": 243.54,
+      "def": 718.94
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6902.02,
+      "atk": 271.26,
+      "def": 803.4
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7480.51,
+      "atk": 295.02,
+      "def": 870.66
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8211.24,
+      "atk": 324.39,
+      "def": 955.97
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8788.17,
+      "atk": 340.89,
+      "def": 1022.76
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9517.34,
+      "atk": 368.5,
+      "def": 1107.25
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10095.67,
+      "atk": 385.0,
+      "def": 1174.04
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10825.0,
+      "atk": 412.5,
+      "def": 1258.87
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",

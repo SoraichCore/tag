@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 842.0,
+      "atk": 36.0,
+      "def": 92.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2189.2,
+      "atk": 93.6,
+      "def": 235.52
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2751.66,
+      "atk": 119.88,
+      "def": 295.32
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4170.01,
+      "atk": 180.0,
+      "def": 447.12
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4723.62,
+      "atk": 208.08,
+      "def": 506.92
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5439.32,
+      "atk": 237.96,
+      "def": 583.28
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6003.46,
+      "atk": 265.68,
+      "def": 642.16
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6710.74,
+      "atk": 295.92,
+      "def": 717.6
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7273.2,
+      "atk": 321.84,
+      "def": 777.68
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7983.68,
+      "atk": 353.88,
+      "def": 853.88
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8544.62,
+      "atk": 371.88,
+      "def": 913.53
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9253.58,
+      "atk": 402.0,
+      "def": 989.0
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9815.89,
+      "atk": 420.0,
+      "def": 1048.66
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10525.0,
+      "atk": 450.0,
+      "def": 1124.42
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
@@ -13,7 +127,41 @@
     "Resonance Liberation Damage",
     "Heavy Attack DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Iuno/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Iuno/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "At First, She Closed Her Eyes",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Iuno/Backstory"
+      },
+      {
+        "title": "I Offer You the Bitterness of a Moongazer",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Iuno/Backstory"
+      },
+      {
+        "title": "With Uncertainty, With Danger, With Defeat",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Iuno/Backstory"
+      },
+      {
+        "title": "A Thousand Times Has the Moon Fallen",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Iuno/Backstory"
+      },
+      {
+        "title": "At Last, the Cycle Begins Again",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Iuno/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "no data yet",
   "nation": "Rinascita",

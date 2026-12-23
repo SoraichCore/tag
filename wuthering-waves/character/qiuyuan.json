@@ -6,13 +6,161 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 979.0,
+      "atk": 30.0,
+      "def": 98.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2545.4,
+      "atk": 78.0,
+      "def": 250.88
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3199.37,
+      "atk": 99.9,
+      "def": 314.58
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4848.5,
+      "atk": 150.0,
+      "def": 476.28
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5492.19,
+      "atk": 173.4,
+      "def": 539.98
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6324.34,
+      "atk": 198.3,
+      "def": 621.32
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6980.27,
+      "atk": 221.4,
+      "def": 684.04
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7802.63,
+      "atk": 246.6,
+      "def": 764.4
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8456.6,
+      "atk": 268.2,
+      "def": 828.39
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 9282.68,
+      "atk": 294.9,
+      "def": 909.56
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9934.89,
+      "atk": 309.9,
+      "def": 973.11
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10759.21,
+      "atk": 335.0,
+      "def": 1053.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11413.01,
+      "atk": 350.0,
+      "def": 1117.05
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 12237.5,
+      "atk": 375.0,
+      "def": 1197.76
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
     "Heavy Attack Damage",
     "Echo Skill DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Qiuyuan/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Qiuyuan/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Tempered",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Qiuyuan/Backstory"
+      },
+      {
+        "title": "Concealed",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Qiuyuan/Backstory"
+      },
+      {
+        "title": "Unsheathed",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Qiuyuan/Backstory"
+      },
+      {
+        "title": "Shattered",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Qiuyuan/Backstory"
+      },
+      {
+        "title": "Reforged",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Qiuyuan/Backstory"
+      }
+    ]
+  },
   "gender": "Male",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

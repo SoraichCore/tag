@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 862.0,
+      "atk": 35.0,
+      "def": 93.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2241.2,
+      "atk": 91.0,
+      "def": 238.08
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2817.02,
+      "atk": 116.55,
+      "def": 298.53
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4269.05,
+      "atk": 175.0,
+      "def": 451.98
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4835.82,
+      "atk": 202.3,
+      "def": 512.43
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5568.52,
+      "atk": 231.35,
+      "def": 589.62
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6146.06,
+      "atk": 258.3,
+      "def": 649.14
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6870.14,
+      "atk": 287.7,
+      "def": 725.4
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7445.96,
+      "atk": 312.9,
+      "def": 786.13
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8173.31,
+      "atk": 344.05,
+      "def": 863.16
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8747.58,
+      "atk": 361.55,
+      "def": 923.46
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9473.38,
+      "atk": 390.83,
+      "def": 999.75
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10049.04,
+      "atk": 408.33,
+      "def": 1060.05
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10775.0,
+      "atk": 437.5,
+      "def": 1136.65
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
@@ -13,7 +127,41 @@
     "Spectro DMG Amplification",
     "Spectro Frazzle"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Zani/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Zani/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "\"A Regular\"",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Zani/Backstory"
+      },
+      {
+        "title": "Shadow of the Blaze",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Zani/Backstory"
+      },
+      {
+        "title": "Best Employee",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Zani/Backstory"
+      },
+      {
+        "title": "Night's Solitary Path",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Zani/Backstory"
+      },
+      {
+        "title": "Eve of the Carnevale",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Zani/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Rinascita",
   "nation": "Rinascita",

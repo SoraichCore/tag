@@ -6,13 +6,161 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 929.0,
+      "atk": 38.0,
+      "def": 98.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2415.4,
+      "atk": 98.8,
+      "def": 250.88
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3035.97,
+      "atk": 126.54,
+      "def": 314.58
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4600.87,
+      "atk": 190.0,
+      "def": 476.28
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5211.69,
+      "atk": 219.64,
+      "def": 539.98
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6001.34,
+      "atk": 251.18,
+      "def": 621.32
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6623.77,
+      "atk": 280.44,
+      "def": 684.04
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7404.13,
+      "atk": 312.36,
+      "def": 764.4
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8024.7,
+      "atk": 339.72,
+      "def": 828.39
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8808.59,
+      "atk": 373.54,
+      "def": 909.56
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9427.49,
+      "atk": 392.54,
+      "def": 973.11
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10209.71,
+      "atk": 424.33,
+      "def": 1053.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10830.12,
+      "atk": 443.33,
+      "def": 1117.05
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11612.5,
+      "atk": 475.0,
+      "def": 1197.76
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
     "Traction",
     "Aero Erosion"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Ciaccona/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Ciaccona/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Music and the World",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Ciaccona/Backstory"
+      },
+      {
+        "title": "Poems and the World",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Ciaccona/Backstory"
+      },
+      {
+        "title": "Fate and the Door",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Ciaccona/Backstory"
+      },
+      {
+        "title": "For the Stories, She Shall Sing",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Ciaccona/Backstory"
+      },
+      {
+        "title": "For Herself, She Shall Sing",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Ciaccona/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Rinascita",
   "nation": "Rinascita",

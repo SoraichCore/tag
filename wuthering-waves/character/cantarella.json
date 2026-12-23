@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 928.0,
+      "atk": 32.0,
+      "def": 90.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2412.8,
+      "atk": 83.2,
+      "def": 230.4
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3032.7,
+      "atk": 106.56,
+      "def": 288.9
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4595.92,
+      "atk": 160.0,
+      "def": 437.4
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5206.08,
+      "atk": 184.96,
+      "def": 495.9
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5994.88,
+      "atk": 211.52,
+      "def": 570.6
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6616.64,
+      "atk": 236.16,
+      "def": 628.2
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7396.16,
+      "atk": 263.04,
+      "def": 702.0
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8016.06,
+      "atk": 286.08,
+      "def": 760.77
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8799.11,
+      "atk": 314.56,
+      "def": 835.31
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9417.34,
+      "atk": 330.56,
+      "def": 893.67
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10198.72,
+      "atk": 357.33,
+      "def": 967.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10818.46,
+      "atk": 373.33,
+      "def": 1025.86
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11600.0,
+      "atk": 400.0,
+      "def": 1099.98
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
@@ -15,7 +129,41 @@
     "Havoc DMG Amplification",
     "Resonance Skill DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Cantarella/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Cantarella/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Round Table",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cantarella/Backstory"
+      },
+      {
+        "title": "Thorned Crown",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cantarella/Backstory"
+      },
+      {
+        "title": "Jellyfish Lamp",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cantarella/Backstory"
+      },
+      {
+        "title": "Uncaged Bird",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cantarella/Backstory"
+      },
+      {
+        "title": "Lucid Dream",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cantarella/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Rinascita",
   "nation": "Rinascita",

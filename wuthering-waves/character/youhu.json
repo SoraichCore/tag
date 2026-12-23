@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 798.0,
+      "atk": 21.0,
+      "def": 86.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2074.8,
+      "atk": 54.6,
+      "def": 220.16
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2607.86,
+      "atk": 69.93,
+      "def": 276.06
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3952.1,
+      "atk": 105.0,
+      "def": 417.96
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4476.78,
+      "atk": 121.38,
+      "def": 473.86
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5155.08,
+      "atk": 138.81,
+      "def": 545.24
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 5689.74,
+      "atk": 154.98,
+      "def": 600.28
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6360.06,
+      "atk": 172.62,
+      "def": 670.8
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 6893.12,
+      "atk": 187.74,
+      "def": 726.96
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7566.48,
+      "atk": 206.43,
+      "def": 798.19
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8098.1,
+      "atk": 216.93,
+      "def": 853.95
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8770.02,
+      "atk": 234.5,
+      "def": 924.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9302.94,
+      "atk": 245.0,
+      "def": 980.27
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9975.0,
+      "atk": 262.5,
+      "def": 1051.09
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
@@ -13,7 +127,35 @@
     "Vibration Strength Reduction",
     "Coordinated Attack DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "CharacterStories": [
+      {
+        "title": "Street Antique Appraisal",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Youhu/Backstory"
+      },
+      {
+        "title": "A Returned Treasure",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Youhu/Backstory"
+      },
+      {
+        "title": "Where History Endures",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Youhu/Backstory"
+      },
+      {
+        "title": "The Value of Antiques",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Youhu/Backstory"
+      },
+      {
+        "title": "The Ruyi Ring",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Youhu/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

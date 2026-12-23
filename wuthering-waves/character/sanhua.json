@@ -6,12 +6,154 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 805.0,
+      "atk": 22.0,
+      "def": 77.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2093.0,
+      "atk": 57.2,
+      "def": 197.12
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2630.74,
+      "atk": 73.26,
+      "def": 247.17
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3986.76,
+      "atk": 110.0,
+      "def": 374.22
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4516.05,
+      "atk": 127.16,
+      "def": 424.27
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5200.3,
+      "atk": 145.42,
+      "def": 488.18
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 5739.65,
+      "atk": 162.36,
+      "def": 537.46
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6415.85,
+      "atk": 180.84,
+      "def": 600.6
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 6953.59,
+      "atk": 196.68,
+      "def": 650.88
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7632.85,
+      "atk": 216.26,
+      "def": 714.66
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8169.14,
+      "atk": 227.26,
+      "def": 764.59
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8846.95,
+      "atk": 245.67,
+      "def": 827.75
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9384.55,
+      "atk": 256.67,
+      "def": 877.68
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10062.5,
+      "atk": 275.0,
+      "def": 941.09
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
     "Basic Attack DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "CharacterStories": [
+      {
+        "title": "The Magistrate's Bodyguard",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Sanhua/Backstory"
+      },
+      {
+        "title": "Sudden Snowfall",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Sanhua/Backstory"
+      },
+      {
+        "title": "Lingering Coldness",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Sanhua/Backstory"
+      },
+      {
+        "title": "Falling Petals",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Sanhua/Backstory"
+      },
+      {
+        "title": "Thawing Frost",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Sanhua/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

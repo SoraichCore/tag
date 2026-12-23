@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 934.0,
+      "atk": 30.0,
+      "def": 107.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2428.4,
+      "atk": 78.0,
+      "def": 273.92
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3052.31,
+      "atk": 99.9,
+      "def": 343.47
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4625.63,
+      "atk": 150.0,
+      "def": 520.02
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5239.74,
+      "atk": 173.4,
+      "def": 589.57
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6033.64,
+      "atk": 198.3,
+      "def": 678.38
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6659.42,
+      "atk": 221.4,
+      "def": 746.86
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7443.98,
+      "atk": 246.6,
+      "def": 834.6
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8067.89,
+      "atk": 268.2,
+      "def": 904.47
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8856.0,
+      "atk": 294.9,
+      "def": 993.09
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 9478.23,
+      "atk": 309.9,
+      "def": 1062.48
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10264.66,
+      "atk": 335.0,
+      "def": 1150.25
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 10888.41,
+      "atk": 350.0,
+      "def": 1219.63
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11675.0,
+      "atk": 375.0,
+      "def": 1307.75
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
@@ -13,7 +127,41 @@
     "Fusion DMG Amplification",
     "Resonance Skill DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Brant/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Brant/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "An Improvised Afternoon at the Tavern",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Brant/Backstory"
+      },
+      {
+        "title": "Dusk, When Fools Sing",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Brant/Backstory"
+      },
+      {
+        "title": "Reflections by the Campfire",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Brant/Backstory"
+      },
+      {
+        "title": "Through the Sea Storms",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Brant/Backstory"
+      },
+      {
+        "title": "When the Carnevale Ends",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Brant/Backstory"
+      }
+    ]
+  },
   "gender": "Male",
   "birthplace": "Rinascita",
   "nation": "no data yet",

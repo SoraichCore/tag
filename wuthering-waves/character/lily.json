@@ -6,13 +6,48 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
     "Traction",
     "DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lily/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lily/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Her Childhood",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lily/Backstory"
+      },
+      {
+        "title": "Her Calling",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lily/Backstory"
+      },
+      {
+        "title": "Her Compassion",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lily/Backstory"
+      },
+      {
+        "title": "Her Return",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lily/Backstory"
+      },
+      {
+        "title": "Her Promise",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lily/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Federated Cities",
   "nation": "New Federation",

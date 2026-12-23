@@ -6,13 +6,155 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 1025.0,
+      "atk": 17.0,
+      "def": 82.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2665.0,
+      "atk": 44.2,
+      "def": 209.92
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3349.7,
+      "atk": 56.61,
+      "def": 263.22
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 5076.31,
+      "atk": 85.0,
+      "def": 398.52
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5750.25,
+      "atk": 98.26,
+      "def": 451.82
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6621.5,
+      "atk": 112.37,
+      "def": 519.88
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 7308.25,
+      "atk": 125.46,
+      "def": 572.36
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 8169.25,
+      "atk": 139.74,
+      "def": 639.6
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 8853.95,
+      "atk": 151.98,
+      "def": 693.15
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 9718.84,
+      "atk": 167.11,
+      "def": 761.06
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 10401.7,
+      "atk": 175.61,
+      "def": 814.23
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 11264.75,
+      "atk": 189.83,
+      "def": 881.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 11949.27,
+      "atk": 198.33,
+      "def": 934.67
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 12812.5,
+      "atk": 212.5,
+      "def": 1002.2
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
     "Coordinated Attack",
     "DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "CharacterStories": [
+      {
+        "title": "Principle of Simplicity",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Baizhi/Backstory"
+      },
+      {
+        "title": "The Sphere and the Device",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Baizhi/Backstory"
+      },
+      {
+        "title": "A Close Encounter",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Baizhi/Backstory"
+      },
+      {
+        "title": "Infinitely Close to Zero",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Baizhi/Backstory"
+      },
+      {
+        "title": "The Endpoint",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Baizhi/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Huanglong",
   "nation": "Huanglong",

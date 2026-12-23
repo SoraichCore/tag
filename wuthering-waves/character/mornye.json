@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 1230.0,
+      "atk": 23.0,
+      "def": 111.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 3198.0,
+      "atk": 59.8,
+      "def": 284.16
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 4019.64,
+      "atk": 76.59,
+      "def": 356.31
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 6091.58,
+      "atk": 115.0,
+      "def": 539.46
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6900.3,
+      "atk": 132.94,
+      "def": 611.61
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 7945.8,
+      "atk": 152.03,
+      "def": 703.74
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 8769.9,
+      "atk": 169.74,
+      "def": 774.78
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 9803.1,
+      "atk": 189.06,
+      "def": 865.8
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 10624.74,
+      "atk": 205.62,
+      "def": 938.28
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 11662.61,
+      "atk": 226.09,
+      "def": 1030.22
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 12482.04,
+      "atk": 237.59,
+      "def": 1102.2
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 13517.7,
+      "atk": 256.83,
+      "def": 1193.25
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 14339.12,
+      "atk": 268.33,
+      "def": 1265.23
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 15375.0,
+      "atk": 287.5,
+      "def": 1356.64
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
@@ -14,7 +128,41 @@
     "Tune Strain Response",
     "Off-Tune Buildup Efficiency"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Mornye/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Mornye/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "A Thump",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Mornye/Backstory"
+      },
+      {
+        "title": "Silent Duty",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Mornye/Backstory"
+      },
+      {
+        "title": "Admission Letter",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Mornye/Backstory"
+      },
+      {
+        "title": "The Stars",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Mornye/Backstory"
+      },
+      {
+        "title": "And Then, Another Step",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Mornye/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "New Federation",
   "nation": "Lahai-Roi",

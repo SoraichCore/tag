@@ -6,12 +6,154 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 788.0,
+      "atk": 21.0,
+      "def": 88.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2048.8,
+      "atk": 54.6,
+      "def": 225.28
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 2575.18,
+      "atk": 69.93,
+      "def": 282.48
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3902.57,
+      "atk": 105.0,
+      "def": 427.68
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 4420.68,
+      "atk": 121.38,
+      "def": 484.88
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 5090.48,
+      "atk": 138.81,
+      "def": 557.92
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 5618.44,
+      "atk": 154.98,
+      "def": 614.24
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 6280.36,
+      "atk": 172.62,
+      "def": 686.4
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 6806.74,
+      "atk": 187.74,
+      "def": 743.86
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 7471.66,
+      "atk": 206.43,
+      "def": 816.75
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 7996.62,
+      "atk": 216.93,
+      "def": 873.81
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 8660.12,
+      "atk": 234.5,
+      "def": 946.0
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9186.36,
+      "atk": 245.0,
+      "def": 1003.06
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 9850.0,
+      "atk": 262.5,
+      "def": 1075.54
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
     "Aero DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "CharacterStories": [
+      {
+        "title": "A Bad Deal",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Aalto/Backstory"
+      },
+      {
+        "title": "A Fair Exchange",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Aalto/Backstory"
+      },
+      {
+        "title": "A Perfect Duo",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Aalto/Backstory"
+      },
+      {
+        "title": "A Free Service",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Aalto/Backstory"
+      },
+      {
+        "title": "Water the Flowers, Dear Guest",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Aalto/Backstory"
+      }
+    ]
+  },
   "gender": "Male",
   "birthplace": "New Federation",
   "nation": "The Black Shores",

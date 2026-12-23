@@ -6,13 +6,155 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 1139.0,
+      "atk": 27.0,
+      "def": 90.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 2961.4,
+      "atk": 70.2,
+      "def": 230.4
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3722.25,
+      "atk": 89.91,
+      "def": 288.9
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 5640.9,
+      "atk": 135.0,
+      "def": 437.4
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6389.79,
+      "atk": 156.06,
+      "def": 495.9
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 7357.94,
+      "atk": 178.47,
+      "def": 570.6
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 8121.07,
+      "atk": 199.26,
+      "def": 628.2
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 9077.83,
+      "atk": 221.94,
+      "def": 702.0
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 9838.68,
+      "atk": 241.38,
+      "def": 760.77
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 10799.77,
+      "atk": 265.41,
+      "def": 835.31
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 11558.57,
+      "atk": 278.91,
+      "def": 893.67
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 12517.61,
+      "atk": 301.5,
+      "def": 967.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 13278.26,
+      "atk": 315.0,
+      "def": 1025.86
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 14237.5,
+      "atk": 337.5,
+      "def": 1099.98
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
     "Coordinated Attack",
     "DMG Amplification"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "CharacterStories": [
+      {
+        "title": "Mushrooms 101",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Verina/Backstory"
+      },
+      {
+        "title": "Cultivating Flowers",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Verina/Backstory"
+      },
+      {
+        "title": "Noting the Differences",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Verina/Backstory"
+      },
+      {
+        "title": "Moments of Woe",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Verina/Backstory"
+      },
+      {
+        "title": "A little Time Off",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Verina/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "New Federation",
   "nation": "no data yet",

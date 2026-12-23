@@ -6,6 +6,120 @@
   "baseHp": "no data yet",
   "baseAtk": "no data yet",
   "baseDef": "no data yet",
+  "stats": [
+    {
+      "level": 1,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 1184.0,
+      "atk": 25.0,
+      "def": 50.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 20,
+      "ascension": 0,
+      "hp": 3078.4,
+      "atk": 65.0,
+      "def": 128.0
+    },
+    {
+      "level": 20,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 3869.31,
+      "atk": 83.25,
+      "def": 160.5
+    },
+    {
+      "level": 40,
+      "maxLevel": 40,
+      "ascension": 1,
+      "hp": 5863.76,
+      "atk": 125.0,
+      "def": 243.0
+    },
+    {
+      "level": 40,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 6642.24,
+      "atk": 144.5,
+      "def": 275.5
+    },
+    {
+      "level": 50,
+      "maxLevel": 50,
+      "ascension": 2,
+      "hp": 7648.64,
+      "atk": 165.25,
+      "def": 317.0
+    },
+    {
+      "level": 50,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 8441.92,
+      "atk": 184.5,
+      "def": 349.0
+    },
+    {
+      "level": 60,
+      "maxLevel": 60,
+      "ascension": 3,
+      "hp": 9436.48,
+      "atk": 205.5,
+      "def": 390.0
+    },
+    {
+      "level": 60,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 10227.39,
+      "atk": 223.5,
+      "def": 422.65
+    },
+    {
+      "level": 70,
+      "maxLevel": 70,
+      "ascension": 4,
+      "hp": 11226.45,
+      "atk": 245.75,
+      "def": 464.06
+    },
+    {
+      "level": 70,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 12015.23,
+      "atk": 258.25,
+      "def": 496.48
+    },
+    {
+      "level": 80,
+      "maxLevel": 80,
+      "ascension": 5,
+      "hp": 13012.16,
+      "atk": 279.17,
+      "def": 537.5
+    },
+    {
+      "level": 80,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 13802.86,
+      "atk": 291.67,
+      "def": 569.92
+    },
+    {
+      "level": 90,
+      "maxLevel": 90,
+      "ascension": 6,
+      "hp": 14800.0,
+      "atk": 312.5,
+      "def": 611.1
+    }
+  ],
   "releasePatch": "no data yet",
   "roleTags": [
     "Main Damage Dealer",
@@ -13,7 +127,41 @@
     "Aero DMG Amplification",
     "Traction"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Cartethyia/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Cartethyia/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "The Knight's Faded Hours",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cartethyia/Backstory"
+      },
+      {
+        "title": "Steadfast in the Final Dance",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cartethyia/Backstory"
+      },
+      {
+        "title": "Hesitation Amid Gale and Tide",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cartethyia/Backstory"
+      },
+      {
+        "title": "Yet Within Solitude",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cartethyia/Backstory"
+      },
+      {
+        "title": "The Wandering Knight Marches To Freedom",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Cartethyia/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Rinascita",
   "nation": "Rinascita",
