@@ -165,5 +165,7 @@
   "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/fullbody.webp",
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/alt-banner.webp",
-  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/card-portrait.webp",
+  "weaponName": "no data yet",
+  "weaponImage": "no data yet"
 }

@@ -84,13 +84,14 @@ console.log(phoebe.AltBanner);</code></pre></div>
             <tr><td><code>lore</code></td><td>object</td><td>Story section references, titles, and unlock information.</td></tr>
             <tr><td><code>gender</code>, <code>birthplace</code>, <code>nation</code></td><td>string</td><td>Character profile information.</td></tr>
             <tr><td><code>releaseDate</code></td><td>string</td><td>Release date, when available.</td></tr>
+            <tr><td><code>weaponName</code></td><td>string</td><td>Associated limited 5-star weapon, when listed on the weapon page.</td></tr>
           </tbody></table></div>
           <p class="muted small">Unavailable values use <code>"no data yet"</code>. Empty arrays or absent optional fields indicate that data is not currently available.</p>
         </section>
 
         <section class="doc-section" id="assets">
           <div class="section-kicker">04 / MEDIA</div><h2>Assets</h2><p>Image fields contain absolute jsDelivr URLs. Use the returned value directly as an image source; there is no need to construct a path.</p>
-          <div class="asset-grid"><div class="asset-item"><code>HeadIcon</code><span>Character icon</span></div><div class="asset-item"><code>FullBody</code><span>Full-body render</span></div><div class="asset-item"><code>Banner</code><span>Character banner</span></div><div class="asset-item"><code>AltBanner</code><span>Alternate banner</span></div><div class="asset-item"><code>CardPortrait</code><span>Card portrait</span></div></div>
+          <div class="asset-grid"><div class="asset-item"><code>HeadIcon</code><span>Character icon</span></div><div class="asset-item"><code>FullBody</code><span>Full-body render</span></div><div class="asset-item"><code>Banner</code><span>Character banner</span></div><div class="asset-item"><code>AltBanner</code><span>Alternate banner</span></div><div class="asset-item"><code>CardPortrait</code><span>Card portrait</span></div><div class="asset-item"><code>weaponImage</code><span>Signature weapon artwork</span></div></div>
           <div class="code-card"><div class="code-head"><span>Use an asset URL</span><button class="copy-button" data-copy="asset-code">Copy</button></div><pre id="asset-code"><code class="language-javascript">const image = document.querySelector("img");
 image.src = phoebe.AltBanner;</code></pre></div>
           <p class="muted small">Asset values that are not yet available are set to <code>"no data yet"</code>. Check the value before assigning it to an image element.</p>

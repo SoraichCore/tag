@@ -158,5 +158,7 @@
   "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/fullbody.webp",
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/card-portrait.webp",
+  "weaponName": "no data yet",
+  "weaponImage": "no data yet"
 }

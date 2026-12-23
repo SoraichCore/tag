@@ -71,6 +71,8 @@ Each character record is a separate JSON object. Known top-level fields include:
 | `lore` | object | Story section references, titles, and unlock information. |
 | `gender`, `birthplace`, `nation` | string | Character profile information. |
 | `releaseDate` | string | Release date, when available. |
+| `weaponName` | string | Associated limited 5-star weapon, when listed on the weapon page. |
+| `weaponImage` | string | Absolute CDN URL for the weapon artwork, when available. |
 
 This is a list of known fields, not a guarantee that every record contains every field. Inspect an actual character JSON object for its current shape and nested structures. Do not assume undocumented nested keys.
 
@@ -81,6 +83,7 @@ This is a list of known fields, not a guarantee that every record contains every
 - `Banner`: character banner.
 - `AltBanner`: alternate banner.
 - `CardPortrait`: card portrait.
+- `weaponImage`: associated limited 5-star weapon artwork.
 
 These fields contain absolute jsDelivr URLs when available. An unavailable asset may be represented by `no data yet`.
 

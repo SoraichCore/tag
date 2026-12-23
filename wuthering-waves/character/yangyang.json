@@ -165,5 +165,7 @@
   "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang/fullbody.webp",
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "no data yet"
+  "CardPortrait": "no data yet",
+  "weaponName": "no data yet",
+  "weaponImage": "no data yet"
 }
