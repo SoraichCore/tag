@@ -12,7 +12,38 @@
     "Concerto Efficiency",
     "Spectro Frazzle"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Phoebe/Backstory#Official_Introduction"
+    },
+    "CharacterStories": [
+      {
+        "title": "A Day in the Life of an Acolyte",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Phoebe/Backstory"
+      },
+      {
+        "title": "Home",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Phoebe/Backstory"
+      },
+      {
+        "title": "Countless Nights",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Phoebe/Backstory"
+      },
+      {
+        "title": "But Morning Came",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Phoebe/Backstory"
+      },
+      {
+        "title": "Within Distant Brilliance",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Phoebe/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "Rinascita",
   "nation": "Rinascita",
