@@ -16,7 +16,41 @@
     "Tune Strain Response",
     "Tune Break Boost"
   ],
-  "lore": "no data yet",
+  "lore": {
+    "Introduction": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lynae/Backstory#Official_Introduction"
+    },
+    "Personality": {
+      "source": "https://wutheringwaves.fandom.com/wiki/Lynae/Backstory#Personality"
+    },
+    "CharacterStories": [
+      {
+        "title": "Truancy Record",
+        "unlock": "Intimacy Lv. 1",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lynae/Backstory"
+      },
+      {
+        "title": "Lurking Shadows",
+        "unlock": "Intimacy Lv. 2",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lynae/Backstory"
+      },
+      {
+        "title": "Shifted Winds",
+        "unlock": "Intimacy Lv. 3",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lynae/Backstory"
+      },
+      {
+        "title": "Black and Gold",
+        "unlock": "Intimacy Lv. 4",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lynae/Backstory"
+      },
+      {
+        "title": "Where the Story Begins",
+        "unlock": "Intimacy Lv. 5",
+        "source": "https://wutheringwaves.fandom.com/wiki/Lynae/Backstory"
+      }
+    ]
+  },
   "gender": "Female",
   "birthplace": "New Federation",
   "nation": "Lahai-Roi",
