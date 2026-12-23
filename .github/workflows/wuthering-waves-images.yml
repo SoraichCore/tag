@@ -9,6 +9,11 @@ on:
         description: Character name (leave empty to collect all Resonators)
         required: false
         type: string
+      refresh_discovery:
+        description: Refresh the Released and Upcoming Resonator snapshot from the wiki homepage
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -44,6 +49,25 @@ jobs:
         run: |
           python -m pip install -r tag-script/requirements.txt
           scrapling install
+
+      - name: Refresh discovery snapshot
+        id: refresh_discovery
+        if: github.event_name == 'schedule' || inputs.refresh_discovery
+        continue-on-error: true
+        run: python tag-script/scripts/wuthering_waves/images.py --refresh-discovery-only --output-dir .
+
+      - name: Persist refreshed discovery snapshot
+        if: (github.event_name == 'schedule' || inputs.refresh_discovery) && steps.refresh_discovery.outcome == 'success'
+        run: |
+          git -C tag-script config user.name "github-actions[bot]"
+          git -C tag-script config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C tag-script add snapshots/wuthering_waves/resonators.json
+          if git -C tag-script diff --cached --quiet; then
+            echo "Resonator snapshot is unchanged."
+          else
+            git -C tag-script commit -m "data: refresh Wuthering Waves Resonator snapshot"
+            git -C tag-script push origin HEAD:main
+          fi
 
       - name: Collect images
         shell: bash
