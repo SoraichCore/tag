@@ -1,0 +1,32 @@
+{
+  "name": "Rover",
+  "rarity": 5,
+  "element": "Multiple",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Stagnation",
+    "Spectro Frazzle",
+    "Main Damage Dealer",
+    "Support and Healer",
+    "Resonance Skill Damage",
+    "Aero Erosion",
+    "Concerto Efficiency",
+    "Resonance Skill Damage",
+    "Electro Flare"
+  ],
+  "lore": "no data yet",
+  "gender": "no data yet",
+  "birthplace": "Homeland Civilization",
+  "nation": "The Black Shores",
+  "releaseDate": "May 23, 2024",
+  "HeadIcon": "no data yet",
+  "FullBody": "no data yet",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
+  "CardPortrait": "no data yet"
+}
