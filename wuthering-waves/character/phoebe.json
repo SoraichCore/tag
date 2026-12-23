@@ -1,5 +1,17 @@
 {
   "name": "Phoebe",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Rectifier",
+  "gender": "Female",
+  "birthplace": "Rinascita",
+  "nation": "Rinascita",
+  "releaseDate": "February 13, 2025",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Concerto Efficiency",
+    "Spectro Frazzle"
+  ],
   "HeadIcon": "../assets/phoebe/head.webp",
   "FullBody": "../assets/phoebe/fullbody.webp",
   "Banner": "../assets/phoebe/banner.webp",
