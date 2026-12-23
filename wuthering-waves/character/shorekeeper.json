@@ -165,9 +165,9 @@
   "birthplace": "The Black Shores",
   "nation": "The Black Shores",
   "releaseDate": "September 29, 2024",
-  "HeadIcon": "../assets/shorekeeper/head.webp",
-  "FullBody": "../assets/shorekeeper/fullbody.webp",
-  "Banner": "../assets/shorekeeper/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/shorekeeper/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/shorekeeper/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/shorekeeper/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/shorekeeper/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/shorekeeper/card-portrait.webp"
 }

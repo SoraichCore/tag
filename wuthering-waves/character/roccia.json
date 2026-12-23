@@ -164,9 +164,9 @@
   "birthplace": "Rinascita",
   "nation": "Rinascita",
   "releaseDate": "January 23, 2025",
-  "HeadIcon": "../assets/roccia/head.webp",
-  "FullBody": "../assets/roccia/fullbody.webp",
-  "Banner": "../assets/roccia/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/roccia/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/roccia/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/roccia/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/roccia/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/roccia/card-portrait.webp"
 }

@@ -166,9 +166,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "July 22, 2024",
-  "HeadIcon": "../assets/changli/head.webp",
-  "FullBody": "../assets/changli/fullbody.webp",
-  "Banner": "../assets/changli/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/changli/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/changli/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/changli/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/changli/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/changli/card-portrait.webp"
 }

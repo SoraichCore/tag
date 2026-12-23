@@ -158,9 +158,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "May 23, 2024",
-  "HeadIcon": "../assets/sanhua/head.webp",
-  "FullBody": "../assets/sanhua/fullbody.webp",
-  "Banner": "../assets/sanhua/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sanhua/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sanhua/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sanhua/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/sanhua/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sanhua/card-portrait.webp"
 }

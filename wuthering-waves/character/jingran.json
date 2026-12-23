@@ -51,9 +51,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "September 10, 2026",
-  "HeadIcon": "../assets/jingran/head.webp",
-  "FullBody": "../assets/jingran/fullbody.webp",
-  "Banner": "../assets/jingran/banner.webp",
-  "AltBanner": "../assets/jingran/alt-banner.webp",
-  "CardPortrait": "../assets/jingran/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/card-portrait.webp"
 }

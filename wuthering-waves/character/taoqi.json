@@ -159,8 +159,8 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "May 23, 2024",
-  "HeadIcon": "../assets/taoqi/head.webp",
-  "FullBody": "../assets/taoqi/fullbody.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/taoqi/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/taoqi/fullbody.webp",
   "Banner": "no data yet",
   "AltBanner": "no data yet",
   "CardPortrait": "no data yet"

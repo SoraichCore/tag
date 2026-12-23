@@ -54,9 +54,9 @@
   "birthplace": "New Federation",
   "nation": "Lahai-Roi",
   "releaseDate": "June 13, 2026",
-  "HeadIcon": "../assets/lucilla/head.webp",
-  "FullBody": "../assets/lucilla/fullbody.webp",
-  "Banner": "../assets/lucilla/banner.webp",
-  "AltBanner": "../assets/lucilla/alt-banner.webp",
-  "CardPortrait": "../assets/lucilla/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucilla/card-portrait.webp"
 }

@@ -164,9 +164,9 @@
   "birthplace": "Ragunna",
   "nation": "Rinascita",
   "releaseDate": "January 02, 2025",
-  "HeadIcon": "../assets/carlotta/head.webp",
-  "FullBody": "../assets/carlotta/fullbody.webp",
-  "Banner": "../assets/carlotta/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/carlotta/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/carlotta/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/carlotta/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/carlotta/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/carlotta/card-portrait.webp"
 }

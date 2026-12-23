@@ -165,9 +165,9 @@
   "birthplace": "no data yet",
   "nation": "Rinascita",
   "releaseDate": "August 28, 2025",
-  "HeadIcon": "../assets/augusta/head.webp",
-  "FullBody": "../assets/augusta/fullbody.webp",
-  "Banner": "../assets/augusta/banner.webp",
-  "AltBanner": "../assets/augusta/alt-banner.webp",
-  "CardPortrait": "../assets/augusta/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/card-portrait.webp"
 }

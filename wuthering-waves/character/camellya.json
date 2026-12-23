@@ -165,9 +165,9 @@
   "birthplace": "Unknown",
   "nation": "The Black Shores",
   "releaseDate": "November 14, 2024",
-  "HeadIcon": "../assets/camellya/head.webp",
-  "FullBody": "../assets/camellya/fullbody.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/camellya/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/camellya/fullbody.webp",
   "Banner": "no data yet",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/camellya/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/camellya/card-portrait.webp"
 }

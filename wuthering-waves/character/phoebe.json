@@ -162,9 +162,9 @@
   "birthplace": "Rinascita",
   "nation": "Rinascita",
   "releaseDate": "February 13, 2025",
-  "HeadIcon": "../assets/phoebe/head.webp",
-  "FullBody": "../assets/phoebe/fullbody.webp",
-  "Banner": "../assets/phoebe/banner.webp",
-  "AltBanner": "../assets/phoebe/alt-banner.webp",
-  "CardPortrait": "../assets/phoebe/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phoebe/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phoebe/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phoebe/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phoebe/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phoebe/card-portrait.webp"
 }

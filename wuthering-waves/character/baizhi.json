@@ -159,9 +159,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "May 23, 2024",
-  "HeadIcon": "../assets/baizhi/head.webp",
-  "FullBody": "../assets/baizhi/fullbody.webp",
-  "Banner": "../assets/baizhi/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/baizhi/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/baizhi/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/baizhi/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/baizhi/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/baizhi/card-portrait.webp"
 }

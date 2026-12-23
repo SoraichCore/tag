@@ -166,9 +166,9 @@
   "birthplace": "Rinascita",
   "nation": "Rinascita",
   "releaseDate": "June 12, 2025",
-  "HeadIcon": "../assets/cartethyia/head.webp",
-  "FullBody": "../assets/cartethyia/fullbody.webp",
-  "Banner": "../assets/cartethyia/banner.webp",
-  "AltBanner": "../assets/cartethyia/alt-banner.webp",
-  "CardPortrait": "../assets/cartethyia/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cartethyia/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cartethyia/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cartethyia/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cartethyia/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cartethyia/card-portrait.webp"
 }

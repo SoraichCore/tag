@@ -167,9 +167,9 @@
   "birthplace": "Roya Frostlands",
   "nation": "Lahai-Roi",
   "releaseDate": "February 05, 2026",
-  "HeadIcon": "../assets/aemeath/head.webp",
-  "FullBody": "../assets/aemeath/fullbody.webp",
-  "Banner": "../assets/aemeath/banner.webp",
-  "AltBanner": "../assets/aemeath/alt-banner.webp",
-  "CardPortrait": "../assets/aemeath/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aemeath/card-portrait.webp"
 }

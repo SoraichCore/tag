@@ -165,9 +165,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "June 28, 2024",
-  "HeadIcon": "../assets/jinhsi/head.webp",
-  "FullBody": "../assets/jinhsi/fullbody.webp",
-  "Banner": "../assets/jinhsi/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jinhsi/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jinhsi/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jinhsi/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/jinhsi/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jinhsi/card-portrait.webp"
 }

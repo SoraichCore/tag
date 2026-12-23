@@ -168,9 +168,9 @@
   "birthplace": "Redacted",
   "nation": "Lahai-Roi",
   "releaseDate": "May 21, 2026",
-  "HeadIcon": "../assets/denia/head.webp",
-  "FullBody": "../assets/denia/fullbody.webp",
-  "Banner": "../assets/denia/banner.webp",
-  "AltBanner": "../assets/denia/alt-banner.webp",
-  "CardPortrait": "../assets/denia/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/denia/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/denia/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/denia/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/denia/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/denia/card-portrait.webp"
 }

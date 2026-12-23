@@ -167,9 +167,9 @@
   "birthplace": "Unknown",
   "nation": "Huanglong",
   "releaseDate": "September 30, 2026",
-  "HeadIcon": "../assets/hsin/head.webp",
-  "FullBody": "../assets/hsin/fullbody.webp",
-  "Banner": "../assets/hsin/banner.webp",
-  "AltBanner": "../assets/hsin/alt-banner.webp",
-  "CardPortrait": "../assets/hsin/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hsin/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hsin/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hsin/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hsin/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hsin/card-portrait.webp"
 }

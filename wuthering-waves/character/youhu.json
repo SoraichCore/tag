@@ -160,9 +160,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "October 24, 2024",
-  "HeadIcon": "../assets/youhu/head.webp",
-  "FullBody": "../assets/youhu/fullbody.webp",
-  "Banner": "../assets/youhu/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/youhu/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/youhu/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/youhu/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/youhu/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/youhu/card-portrait.webp"
 }

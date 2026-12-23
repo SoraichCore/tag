@@ -166,9 +166,9 @@
   "birthplace": "Ostina",
   "nation": "no data yet",
   "releaseDate": "July 24, 2025",
-  "HeadIcon": "../assets/phrolova/head.webp",
-  "FullBody": "../assets/phrolova/fullbody.webp",
-  "Banner": "../assets/phrolova/banner.webp",
-  "AltBanner": "../assets/phrolova/alt-banner.webp",
-  "CardPortrait": "../assets/phrolova/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phrolova/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phrolova/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phrolova/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phrolova/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phrolova/card-portrait.webp"
 }

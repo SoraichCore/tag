@@ -52,9 +52,9 @@
   "birthplace": "Federated Cities",
   "nation": "New Federation",
   "releaseDate": "November 12, 2026",
-  "HeadIcon": "../assets/lily/head.webp",
-  "FullBody": "../assets/lily/fullbody.webp",
-  "Banner": "../assets/lily/banner.webp",
-  "AltBanner": "../assets/lily/alt-banner.webp",
-  "CardPortrait": "../assets/lily/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lily/card-portrait.webp"
 }

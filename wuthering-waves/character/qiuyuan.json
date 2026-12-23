@@ -165,9 +165,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "October 30, 2025",
-  "HeadIcon": "../assets/qiuyuan/head.webp",
-  "FullBody": "../assets/qiuyuan/fullbody.webp",
-  "Banner": "../assets/qiuyuan/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qiuyuan/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qiuyuan/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qiuyuan/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/qiuyuan/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qiuyuan/card-portrait.webp"
 }

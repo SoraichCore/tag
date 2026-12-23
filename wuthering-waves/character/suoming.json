@@ -167,9 +167,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "October 22, 2026",
-  "HeadIcon": "../assets/suoming/head.webp",
-  "FullBody": "../assets/suoming/fullbody.webp",
-  "Banner": "../assets/suoming/banner.webp",
-  "AltBanner": "../assets/suoming/alt-banner.webp",
-  "CardPortrait": "../assets/suoming/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suoming/card-portrait.webp"
 }

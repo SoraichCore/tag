@@ -162,9 +162,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "December 12, 2024",
-  "HeadIcon": "../assets/lumi/head.webp",
-  "FullBody": "../assets/lumi/fullbody.webp",
-  "Banner": "../assets/lumi/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lumi/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lumi/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lumi/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/lumi/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lumi/card-portrait.webp"
 }

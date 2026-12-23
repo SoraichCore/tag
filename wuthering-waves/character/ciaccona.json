@@ -165,9 +165,9 @@
   "birthplace": "Rinascita",
   "nation": "Rinascita",
   "releaseDate": "May 22, 2025",
-  "HeadIcon": "../assets/ciaccona/head.webp",
-  "FullBody": "../assets/ciaccona/fullbody.webp",
-  "Banner": "../assets/ciaccona/banner.webp",
-  "AltBanner": "../assets/ciaccona/alt-banner.webp",
-  "CardPortrait": "../assets/ciaccona/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/ciaccona/card-portrait.webp"
 }

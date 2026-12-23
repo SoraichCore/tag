@@ -14,9 +14,9 @@
   "birthplace": "no data yet",
   "nation": "New Federation",
   "releaseDate": "no data yet",
-  "HeadIcon": "../assets/lucielle/head.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucielle/head.webp",
   "FullBody": "no data yet",
-  "Banner": "../assets/lucielle/banner.webp",
-  "AltBanner": "../assets/lucielle/alt-banner.webp",
-  "CardPortrait": "../assets/lucielle/card-portrait.webp"
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucielle/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucielle/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lucielle/card-portrait.webp"
 }

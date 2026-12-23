@@ -165,9 +165,9 @@
   "birthplace": "Roya Frostlands",
   "nation": "Lahai-Roi",
   "releaseDate": "March 19, 2026",
-  "HeadIcon": "../assets/sigrika/head.webp",
-  "FullBody": "../assets/sigrika/fullbody.webp",
-  "Banner": "../assets/sigrika/banner.webp",
-  "AltBanner": "../assets/sigrika/alt-banner.webp",
-  "CardPortrait": "../assets/sigrika/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sigrika/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sigrika/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sigrika/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sigrika/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/sigrika/card-portrait.webp"
 }

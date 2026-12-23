@@ -51,9 +51,9 @@
   "birthplace": "Unknown",
   "nation": "Night City",
   "releaseDate": "June 08, 2026",
-  "HeadIcon": "../assets/rebecca/head.webp",
-  "FullBody": "../assets/rebecca/fullbody.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/rebecca/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/rebecca/fullbody.webp",
   "Banner": "no data yet",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/rebecca/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/rebecca/card-portrait.webp"
 }

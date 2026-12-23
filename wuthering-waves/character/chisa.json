@@ -165,9 +165,9 @@
   "birthplace": "Ashinohara",
   "nation": "Lahai-Roi",
   "releaseDate": "November 20, 2025",
-  "HeadIcon": "../assets/chisa/head.webp",
-  "FullBody": "../assets/chisa/fullbody.webp",
-  "Banner": "../assets/chisa/banner.webp",
-  "AltBanner": "../assets/chisa/alt-banner.webp",
-  "CardPortrait": "../assets/chisa/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/chisa/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/chisa/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/chisa/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/chisa/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/chisa/card-portrait.webp"
 }

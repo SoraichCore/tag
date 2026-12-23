@@ -168,9 +168,9 @@
   "birthplace": "Rinascita",
   "nation": "Rinascita",
   "releaseDate": "March 27, 2025",
-  "HeadIcon": "../assets/cantarella/head.webp",
-  "FullBody": "../assets/cantarella/fullbody.webp",
-  "Banner": "../assets/cantarella/banner.webp",
-  "AltBanner": "../assets/cantarella/alt-banner.webp",
-  "CardPortrait": "../assets/cantarella/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/card-portrait.webp"
 }

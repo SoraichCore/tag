@@ -164,9 +164,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "September 07, 2024",
-  "HeadIcon": "../assets/xiangli-yao/head.webp",
-  "FullBody": "../assets/xiangli-yao/fullbody.webp",
-  "Banner": "../assets/xiangli-yao/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/xiangli-yao/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/xiangli-yao/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/xiangli-yao/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/xiangli-yao/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/xiangli-yao/card-portrait.webp"
 }

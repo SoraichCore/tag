@@ -164,9 +164,9 @@
   "birthplace": "Rinascita",
   "nation": "The Black Shores",
   "releaseDate": "October 09, 2025",
-  "HeadIcon": "../assets/galbrena/head.webp",
-  "FullBody": "../assets/galbrena/fullbody.webp",
-  "Banner": "../assets/galbrena/banner.webp",
-  "AltBanner": "../assets/galbrena/alt-banner.webp",
-  "CardPortrait": "../assets/galbrena/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/galbrena/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/galbrena/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/galbrena/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/galbrena/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/galbrena/card-portrait.webp"
 }

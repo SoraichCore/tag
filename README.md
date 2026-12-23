@@ -4,6 +4,24 @@
 
 This repository serves as the public database for TAG. Data is organized by game and made available in simple, reusable formats for applications and other projects.
 
+## Using the data
+
+Wuthering Waves data is available through jsDelivr. Start with the character index to discover available records:
+
+```text
+https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json
+```
+
+Each character record and image field contains a ready-to-use absolute CDN URL. For example:
+
+```js
+const index = await fetch("https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json").then(response => response.json());
+const phoebe = await fetch(index.characters.find(character => character.slug === "phoebe").dataUrl).then(response => response.json());
+const bannerUrl = phoebe.AltBanner;
+```
+
+The `@main` URLs follow the latest published data. A GitHub Raw URL can be used as a fallback if the CDN is temporarily unavailable.
+
 <!-- WUWA_DATA_SUMMARY_START -->
 ## Wuthering Waves data summary
 

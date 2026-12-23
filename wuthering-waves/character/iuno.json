@@ -166,9 +166,9 @@
   "birthplace": "no data yet",
   "nation": "Rinascita",
   "releaseDate": "September 17, 2025",
-  "HeadIcon": "../assets/iuno/head.webp",
-  "FullBody": "../assets/iuno/fullbody.webp",
-  "Banner": "../assets/iuno/banner.webp",
-  "AltBanner": "../assets/iuno/alt-banner.webp",
-  "CardPortrait": "../assets/iuno/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/iuno/card-portrait.webp"
 }

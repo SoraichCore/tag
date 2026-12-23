@@ -167,9 +167,9 @@
   "birthplace": "New Federation",
   "nation": "Lahai-Roi",
   "releaseDate": "January 15, 2026",
-  "HeadIcon": "../assets/mornye/head.webp",
-  "FullBody": "../assets/mornye/fullbody.webp",
-  "Banner": "../assets/mornye/banner.webp",
-  "AltBanner": "../assets/mornye/alt-banner.webp",
-  "CardPortrait": "../assets/mornye/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/mornye/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/mornye/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/mornye/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/mornye/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/mornye/card-portrait.webp"
 }

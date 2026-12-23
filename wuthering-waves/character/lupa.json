@@ -166,9 +166,9 @@
   "birthplace": "Rinascita",
   "nation": "Rinascita",
   "releaseDate": "July 03, 2025",
-  "HeadIcon": "../assets/lupa/head.webp",
-  "FullBody": "../assets/lupa/fullbody.webp",
-  "Banner": "../assets/lupa/banner.webp",
-  "AltBanner": "../assets/lupa/alt-banner.webp",
-  "CardPortrait": "../assets/lupa/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lupa/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lupa/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lupa/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lupa/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lupa/card-portrait.webp"
 }

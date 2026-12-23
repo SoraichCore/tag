@@ -14,9 +14,9 @@
   "birthplace": "no data yet",
   "nation": "New Federation",
   "releaseDate": "no data yet",
-  "HeadIcon": "../assets/anna/head.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/anna/head.webp",
   "FullBody": "no data yet",
-  "Banner": "../assets/anna/banner.webp",
-  "AltBanner": "../assets/anna/alt-banner.webp",
-  "CardPortrait": "../assets/anna/card-portrait.webp"
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/anna/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/anna/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/anna/card-portrait.webp"
 }

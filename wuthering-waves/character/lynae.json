@@ -169,9 +169,9 @@
   "birthplace": "New Federation",
   "nation": "Lahai-Roi",
   "releaseDate": "December 25, 2025",
-  "HeadIcon": "../assets/lynae/head.webp",
-  "FullBody": "../assets/lynae/fullbody.webp",
-  "Banner": "../assets/lynae/banner.webp",
-  "AltBanner": "../assets/lynae/alt-banner.webp",
-  "CardPortrait": "../assets/lynae/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/lynae/card-portrait.webp"
 }

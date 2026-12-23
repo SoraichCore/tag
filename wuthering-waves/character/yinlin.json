@@ -167,8 +167,8 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "June 06, 2024",
-  "HeadIcon": "../assets/yinlin/head.webp",
-  "FullBody": "../assets/yinlin/fullbody.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yinlin/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yinlin/fullbody.webp",
   "Banner": "no data yet",
   "AltBanner": "no data yet",
   "CardPortrait": "no data yet"

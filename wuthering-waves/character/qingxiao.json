@@ -164,9 +164,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "August 20, 2026",
-  "HeadIcon": "../assets/qingxiao/head.webp",
-  "FullBody": "../assets/qingxiao/fullbody.webp",
-  "Banner": "../assets/qingxiao/banner.webp",
-  "AltBanner": "../assets/qingxiao/alt-banner.webp",
-  "CardPortrait": "../assets/qingxiao/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/card-portrait.webp"
 }

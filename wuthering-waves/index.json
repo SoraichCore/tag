@@ -1,0 +1,578 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T07:23:56Z",
+  "totalCharacters": 65,
+  "expectedCharacters": 65,
+  "characters": [
+    {
+      "name": "Aalto",
+      "slug": "aalto",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/aalto.json",
+      "rarity": 4,
+      "element": "Aero",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Aemeath",
+      "slug": "aemeath",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/aemeath.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Anna",
+      "slug": "anna",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/anna.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "April",
+      "slug": "april",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/april.json"
+    },
+    {
+      "name": "Augusta",
+      "slug": "augusta",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/augusta.json",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Baizhi",
+      "slug": "baizhi",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/baizhi.json",
+      "rarity": 4,
+      "element": "Glacio",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Brant",
+      "slug": "brant",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/brant.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Buling",
+      "slug": "buling",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/buling.json",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Cairn",
+      "slug": "cairn",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/cairn.json"
+    },
+    {
+      "name": "Calcharo",
+      "slug": "calcharo",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/calcharo.json",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Camellya",
+      "slug": "camellya",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/camellya.json",
+      "rarity": 5,
+      "element": "Havoc",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Cantarella",
+      "slug": "cantarella",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/cantarella.json",
+      "rarity": 5,
+      "element": "Havoc",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Carlotta",
+      "slug": "carlotta",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/carlotta.json",
+      "rarity": 5,
+      "element": "Glacio",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Cartethyia",
+      "slug": "cartethyia",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/cartethyia.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Changli",
+      "slug": "changli",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/changli.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Chisa",
+      "slug": "chisa",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/chisa.json",
+      "rarity": 5,
+      "element": "Havoc",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Chixia",
+      "slug": "chixia",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/chixia.json",
+      "rarity": 4,
+      "element": "Fusion",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Ciaccona",
+      "slug": "ciaccona",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/ciaccona.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Danjin",
+      "slug": "danjin",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/danjin.json",
+      "rarity": 4,
+      "element": "Havoc",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Denia",
+      "slug": "denia",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/denia.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Encore",
+      "slug": "encore",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/encore.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Galbrena",
+      "slug": "galbrena",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/galbrena.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Gordia",
+      "slug": "gordia",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/gordia.json"
+    },
+    {
+      "name": "Hiyuki",
+      "slug": "hiyuki",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/hiyuki.json",
+      "rarity": 5,
+      "element": "Glacio",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Hsin",
+      "slug": "hsin",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/hsin.json",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "I.YA",
+      "slug": "i-ya",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/i-ya.json"
+    },
+    {
+      "name": "Iuno",
+      "slug": "iuno",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/iuno.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Jianxin",
+      "slug": "jianxin",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jianxin.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Jingran",
+      "slug": "jingran",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jingran.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Jinhsi",
+      "slug": "jinhsi",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jinhsi.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Jiyan",
+      "slug": "jiyan",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jiyan.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Lily",
+      "slug": "lily",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lily.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Lingyang",
+      "slug": "lingyang",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lingyang.json",
+      "rarity": 5,
+      "element": "Glacio",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Lucielle",
+      "slug": "lucielle",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lucielle.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Lucilla",
+      "slug": "lucilla",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lucilla.json",
+      "rarity": 5,
+      "element": "Glacio",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Lucy",
+      "slug": "lucy",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lucy.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Lumi",
+      "slug": "lumi",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lumi.json",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Lupa",
+      "slug": "lupa",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lupa.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Luuk Herssen",
+      "slug": "luuk-herssen",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/luuk-herssen.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Lynae",
+      "slug": "lynae",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lynae.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Mornye",
+      "slug": "mornye",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/mornye.json",
+      "rarity": 5,
+      "element": "Fusion",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Mortefi",
+      "slug": "mortefi",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/mortefi.json",
+      "rarity": 4,
+      "element": "Fusion",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Phoebe",
+      "slug": "phoebe",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/phoebe.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Phrolova",
+      "slug": "phrolova",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/phrolova.json",
+      "rarity": 5,
+      "element": "Havoc",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Qingxiao",
+      "slug": "qingxiao",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/qingxiao.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Qiuyuan",
+      "slug": "qiuyuan",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/qiuyuan.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Rebecca",
+      "slug": "rebecca",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/rebecca.json",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Pistols"
+    },
+    {
+      "name": "Roccia",
+      "slug": "roccia",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/roccia.json",
+      "rarity": 5,
+      "element": "Havoc",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Rover",
+      "slug": "rover",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/rover.json",
+      "rarity": 5,
+      "element": "Multiple",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Sanhua",
+      "slug": "sanhua",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/sanhua.json",
+      "rarity": 4,
+      "element": "Glacio",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Shorekeeper",
+      "slug": "shorekeeper",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/shorekeeper.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Sigrika",
+      "slug": "sigrika",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/sigrika.json",
+      "rarity": 5,
+      "element": "Aero",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Simulsys",
+      "slug": "simulsys",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/simulsys.json"
+    },
+    {
+      "name": "Suisui",
+      "slug": "suisui",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/suisui.json",
+      "rarity": 5,
+      "element": "Glacio",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Suoming",
+      "slug": "suoming",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/suoming.json",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Taoqi",
+      "slug": "taoqi",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/taoqi.json",
+      "rarity": 4,
+      "element": "Havoc",
+      "weaponType": "Broadblade"
+    },
+    {
+      "name": "Verina",
+      "slug": "verina",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/verina.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Xiangli Yao",
+      "slug": "xiangli-yao",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/xiangli-yao.json",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Yangyang",
+      "slug": "yangyang",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yangyang.json",
+      "rarity": 4,
+      "element": "Aero",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Yangyang: Xuanling",
+      "slug": "yangyang-xuanling",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yangyang-xuanling.json",
+      "rarity": 5,
+      "element": "Havoc",
+      "weaponType": "Sword"
+    },
+    {
+      "name": "Yinlin",
+      "slug": "yinlin",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yinlin.json",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Rectifier"
+    },
+    {
+      "name": "Youhu",
+      "slug": "youhu",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/youhu.json",
+      "rarity": 4,
+      "element": "Glacio",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Yuanwu",
+      "slug": "yuanwu",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yuanwu.json",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Zani",
+      "slug": "zani",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/zani.json",
+      "rarity": 5,
+      "element": "Spectro",
+      "weaponType": "Gauntlets"
+    },
+    {
+      "name": "Zhezhi",
+      "slug": "zhezhi",
+      "status": "Released",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/zhezhi.json",
+      "rarity": 5,
+      "element": "Glacio",
+      "weaponType": "Rectifier"
+    }
+  ]
+}

@@ -14,9 +14,9 @@
   "birthplace": "no data yet",
   "nation": "New Federation",
   "releaseDate": "no data yet",
-  "HeadIcon": "../assets/april/head.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/april/head.webp",
   "FullBody": "no data yet",
   "Banner": "no data yet",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/april/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/april/card-portrait.webp"
 }

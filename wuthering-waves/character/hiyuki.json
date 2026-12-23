@@ -166,9 +166,9 @@
   "birthplace": "Ashinohara",
   "nation": "Lahai-Roi",
   "releaseDate": "April 30, 2026",
-  "HeadIcon": "../assets/hiyuki/head.webp",
-  "FullBody": "../assets/hiyuki/fullbody.webp",
-  "Banner": "../assets/hiyuki/banner.webp",
-  "AltBanner": "../assets/hiyuki/alt-banner.webp",
-  "CardPortrait": "../assets/hiyuki/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/hiyuki/card-portrait.webp"
 }

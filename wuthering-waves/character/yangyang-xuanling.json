@@ -166,9 +166,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "July 10, 2026",
-  "HeadIcon": "../assets/yangyang-xuanling/head.webp",
-  "FullBody": "../assets/yangyang-xuanling/fullbody.webp",
-  "Banner": "../assets/yangyang-xuanling/banner.webp",
-  "AltBanner": "../assets/yangyang-xuanling/alt-banner.webp",
-  "CardPortrait": "../assets/yangyang-xuanling/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang-xuanling/card-portrait.webp"
 }

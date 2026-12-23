@@ -165,9 +165,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "May 23, 2024",
-  "HeadIcon": "../assets/yangyang/head.webp",
-  "FullBody": "../assets/yangyang/fullbody.webp",
-  "Banner": "../assets/yangyang/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yangyang/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "no data yet"
 }

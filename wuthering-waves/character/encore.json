@@ -158,9 +158,9 @@
   "birthplace": "New Federation",
   "nation": "The Black Shores",
   "releaseDate": "May 23, 2024",
-  "HeadIcon": "../assets/encore/head.webp",
-  "FullBody": "../assets/encore/fullbody.webp",
-  "Banner": "../assets/encore/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/encore/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/encore/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/encore/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/encore/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/encore/card-portrait.webp"
 }

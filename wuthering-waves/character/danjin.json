@@ -158,9 +158,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "May 23, 2024",
-  "HeadIcon": "../assets/danjin/head.webp",
-  "FullBody": "../assets/danjin/fullbody.webp",
-  "Banner": "../assets/danjin/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/danjin/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/danjin/card-portrait.webp"
 }

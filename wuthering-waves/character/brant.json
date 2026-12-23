@@ -166,9 +166,9 @@
   "birthplace": "Rinascita",
   "nation": "no data yet",
   "releaseDate": "March 06, 2025",
-  "HeadIcon": "../assets/brant/head.webp",
-  "FullBody": "../assets/brant/fullbody.webp",
-  "Banner": "../assets/brant/banner.webp",
-  "AltBanner": "../assets/brant/alt-banner.webp",
-  "CardPortrait": "../assets/brant/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/brant/card-portrait.webp"
 }

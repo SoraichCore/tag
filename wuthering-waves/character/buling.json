@@ -52,9 +52,9 @@
   "birthplace": "Huanglong",
   "nation": "The Black Shores",
   "releaseDate": "December 11, 2025",
-  "HeadIcon": "../assets/buling/head.webp",
-  "FullBody": "../assets/buling/fullbody.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/buling/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/buling/fullbody.webp",
   "Banner": "no data yet",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/buling/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/buling/card-portrait.webp"
 }

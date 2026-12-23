@@ -159,9 +159,9 @@
   "birthplace": "New Federation",
   "nation": "no data yet",
   "releaseDate": "May 23, 2024",
-  "HeadIcon": "../assets/verina/head.webp",
-  "FullBody": "../assets/verina/fullbody.webp",
-  "Banner": "../assets/verina/banner.webp",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/verina/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/verina/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/verina/banner.webp",
   "AltBanner": "no data yet",
-  "CardPortrait": "../assets/verina/card-portrait.webp"
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/verina/card-portrait.webp"
 }

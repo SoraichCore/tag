@@ -165,9 +165,9 @@
   "birthplace": "Huanglong",
   "nation": "Huanglong",
   "releaseDate": "July 30, 2026",
-  "HeadIcon": "../assets/suisui/head.webp",
-  "FullBody": "../assets/suisui/fullbody.webp",
-  "Banner": "../assets/suisui/banner.webp",
-  "AltBanner": "../assets/suisui/alt-banner.webp",
-  "CardPortrait": "../assets/suisui/card-portrait.webp"
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/head.webp",
+  "FullBody": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/fullbody.webp",
+  "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/banner.webp",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/suisui/card-portrait.webp"
 }
