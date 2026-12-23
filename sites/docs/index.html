@@ -1,58 +1,81 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100d18">
+  <meta name="theme-color" content="#111214">
   <meta name="description" content="TAG developer documentation. Explore public game data and learn how to fetch it from the TAG CDN.">
-  <title>TAG — Documentation</title>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <title>TAG Documentation</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css">
   <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <div class="shell">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#top" aria-label="TAG home"><span class="brand-mark">T</span><span>TAG<span class="brand-sub">DOCUMENTATION</span></span></a>
-      <div class="side-label">GET STARTED</div>
-      <nav class="side-nav" aria-label="Documentation">
-        <a class="active" href="#introduction">Introduction</a>
-        <a href="#quick-start">Quick start</a>
-        <a href="#data-index">Data index</a>
-        <a href="#character-data">Character data</a>
-        <a href="#assets">Assets</a>
-        <a href="#examples">Examples</a>
-        <a href="#availability">Availability</a>
-      </nav>
-      <div class="sidebar-bottom"><span class="status-dot"></span> Public data · <a href="https://github.com/SoraichCore/tag" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-    </aside>
-    <main id="top">
-      <header class="topbar"><button class="menu-button" id="menu-button" aria-label="Toggle navigation">☰</button><span class="topbar-title">TAG / Documentation</span><div class="topbar-actions"><a class="llm-link" href="./llm.txt" target="_blank" rel="noreferrer">LLM guide ↗</a><a href="https://github.com/SoraichCore/tag" target="_blank" rel="noreferrer">Repository ↗</a></div></header>
-      <aside class="floating-stats" aria-label="Live character data statistics">
-        <div class="floating-stats-heading"><span class="status-dot"></span> LIVE DATA</div>
-        <div class="floating-stat"><span>Characters</span><strong id="total-count">—</strong></div>
-        <div class="floating-stat"><span>Released</span><strong id="released-count">—</strong></div>
-        <div class="floating-stat"><span>Upcoming</span><strong id="upcoming-count">—</strong></div>
-        <div class="floating-updated"><span>Data updated</span><strong id="updated-at">—</strong></div>
-      </aside>
-      <div class="content">
-        <section class="doc-section" id="quick-start">
-          <div class="section-kicker">01 / GET STARTED</div><h2>Quick start</h2><p>Fetch the Wuthering Waves character index, select a record, then fetch its detail JSON. The index provides absolute CDN URLs, so you can use them directly.</p>
-          <div class="code-card"><div class="code-head"><span>JavaScript</span><button class="copy-button" data-copy="quick-code">Copy</button></div><pre id="quick-code"><code class="language-javascript">const INDEX_URL = "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json";
+  <header class="topbar">
+    <a class="brand" href="#introduction">TAG <span>docs</span></a>
+    <div class="topbar-links">
+      <a href="./llm.txt" target="_blank" rel="noreferrer">llm.txt</a>
+      <a href="https://github.com/SoraichCore/tag" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </header>
 
-const index = await fetch(INDEX_URL).then(response => response.json());
-const phoebeEntry = index.characters.find(character => character.slug === "phoebe");
-const phoebe = await fetch(phoebeEntry.dataUrl).then(response => response.json());
+  <div class="layout">
+    <nav class="side-nav" aria-label="Documentation">
+      <a href="#introduction">Introduction</a>
+      <a href="#quick-start">Quick start</a>
+      <a href="#data-index">Data index</a>
+      <a href="#character-data">Character data</a>
+      <a href="#assets">Assets</a>
+      <a href="#examples">Find a character</a>
+      <a href="#caching">Caching</a>
+      <a href="#availability">Availability</a>
+      <p class="stats">
+        <span><strong id="total-count">–</strong> characters</span>
+        <span><strong id="released-count">–</strong> released</span>
+        <span><strong id="upcoming-count">–</strong> upcoming</span>
+        <span>updated <strong id="updated-at">–</strong></span>
+      </p>
+    </nav>
 
-console.log(phoebe.name);
-console.log(phoebe.AltBanner);</code></pre></div>
-          <div class="callout"><span class="callout-icon">i</span><p><strong>That's it.</strong> TAG's public data is static JSON hosted through jsDelivr. You don't need a GitHub token or API key.</p></div>
-        </section>
+    <main>
+      <section id="introduction">
+        <h1>TAG documentation</h1>
+        <p>TAG publishes Wuthering Waves character data and images as static files, served through jsDelivr. No API key or GitHub token is needed.</p>
+      </section>
 
-        <section class="doc-section" id="data-index">
-          <div class="section-kicker">02 / DISCOVERY</div><h2>Data index</h2><p>Use the index as the entry point for discovering records. It contains summary metadata and a direct <code>dataUrl</code> for each character.</p>
-          <div class="endpoint"><div><span class="method">GET</span><code> /wuthering-waves/index.json</code></div><button class="copy-button" data-copy-text="https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json">Copy URL</button></div>
-          <div class="code-card"><div class="code-head"><span>Response shape</span><button class="copy-button" data-copy="index-code">Copy</button></div><pre id="index-code"><code class="language-json">{
+      <section id="quick-start">
+        <h2>Quick start</h2>
+        <p>Fetch the character index, pick a record, then fetch its detail JSON. The index provides absolute CDN URLs, so you can use them directly.</p>
+        <div class="code">
+          <div class="code-head"><span>JavaScript</span><button type="button" data-copy="quick-code">Copy</button></div>
+          <pre id="quick-code"><code class="language-javascript">const INDEX_URL = "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json";
+
+async function getJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`Request failed: ${response.status}`);
+  return response.json();
+}
+
+const index = await getJson(INDEX_URL);
+const entry = index.characters.find(character => character.slug === "phoebe");
+if (!entry) throw new Error("Character not found");
+
+const phoebe = await getJson(entry.dataUrl);
+console.log(phoebe.name);</code></pre>
+        </div>
+      </section>
+
+      <section id="data-index">
+        <h2>Data index</h2>
+        <p>The index is the entry point. It holds summary metadata and a direct <code>dataUrl</code> for each character.</p>
+        <div class="endpoint">
+          <code>GET /wuthering-waves/index.json</code>
+          <button type="button" data-copy-text="https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json">Copy URL</button>
+        </div>
+        <div class="code">
+          <div class="code-head"><span>Response shape</span><button type="button" data-copy="index-code">Copy</button></div>
+          <pre id="index-code"><code class="language-json">{
   "version": 1,
   "updatedAt": "2026-12-23T07:23:56Z",
   "totalCharacters": 65,
@@ -68,51 +91,123 @@ console.log(phoebe.AltBanner);</code></pre></div>
       "weaponType": "Rectifier"
     }
   ]
-}</code></pre></div>
-          <p class="muted small">Optional metadata such as rarity, element, and weapon type may be absent when the source has no confirmed value.</p>
-        </section>
+}</code></pre>
+        </div>
+        <p class="note"><code>rarity</code>, <code>element</code> and <code>weaponType</code> may be absent, especially for characters with status <code>Upcoming</code>.</p>
+      </section>
 
-        <section class="doc-section" id="character-data">
-          <div class="section-kicker">03 / RECORDS</div><h2>Character data</h2><p>Each character has an individual JSON file. The existing top-level fields are kept simple, with arrays and objects for data that naturally has multiple entries.</p>
-          <div class="table-wrap"><table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody>
-            <tr><td><code>name</code></td><td>string</td><td>Character display name.</td></tr>
-            <tr><td><code>rarity</code></td><td>number</td><td>Character rarity, when available.</td></tr>
-            <tr><td><code>element</code></td><td>string</td><td>Resonance attribute.</td></tr>
-            <tr><td><code>weaponType</code></td><td>string</td><td>Weapon category.</td></tr>
-            <tr><td><code>stats</code></td><td>array</td><td>Level, max level, ascension, HP, ATK, and DEF rows.</td></tr>
-            <tr><td><code>roleTags</code></td><td>array</td><td>Combat role tags.</td></tr>
-            <tr><td><code>lore</code></td><td>object</td><td>Story section references, titles, and unlock information.</td></tr>
-            <tr><td><code>gender</code>, <code>birthplace</code>, <code>nation</code></td><td>string</td><td>Character profile information.</td></tr>
-            <tr><td><code>releaseDate</code></td><td>string</td><td>Release date, when available.</td></tr>
-            <tr><td><code>weaponName</code></td><td>string</td><td>Associated limited 5-star weapon, when listed on the weapon page.</td></tr>
-          </tbody></table></div>
-          <p class="muted small">Unavailable values use <code>"no data yet"</code>. Empty arrays or absent optional fields indicate that data is not currently available.</p>
-        </section>
+      <section id="character-data">
+        <h2>Character data</h2>
+        <p>Each character has its own JSON file. This is Phoebe's record, shortened to one entry per list.</p>
+        <div class="code">
+          <div class="code-head"><span>character/phoebe.json (shortened)</span><button type="button" data-copy="record-code">Copy</button></div>
+          <pre id="record-code"><code class="language-json">{
+  "name": "Phoebe",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Rectifier",
+  "weaponName": "Luminous Hymn",
+  "stats": [
+    { "level": 1, "maxLevel": 20, "ascension": 0, "hp": 866.0, "atk": 33.0, "def": 103.0 }
+  ],
+  "roleTags": ["Main Damage Dealer"],
+  "lore": {
+    "Introduction": "...",
+    "Personality": "...",
+    "CharacterStories": [
+      {
+        "title": "Home",
+        "unlock": "Intimacy Lv. 2",
+        "story": "..."
+      }
+    ]
+  },
+  "gender": "Female",
+  "birthplace": "Rinascita",
+  "nation": "Rinascita",
+  "releaseDate": "February 13, 2025",
+  "HeadIcon": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/phoebe/head.webp"
+}</code></pre>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><code>name</code></td><td>string</td><td>Character display name.</td></tr>
+              <tr><td><code>rarity</code></td><td>number</td><td>Character rarity, when available.</td></tr>
+              <tr><td><code>element</code></td><td>string</td><td>Resonance attribute.</td></tr>
+              <tr><td><code>weaponType</code></td><td>string</td><td>Weapon category.</td></tr>
+              <tr><td><code>stats</code></td><td>array</td><td>Level, max level, ascension, HP, ATK, and DEF rows.</td></tr>
+              <tr><td><code>roleTags</code></td><td>array</td><td>Combat role tags.</td></tr>
+              <tr><td><code>lore</code></td><td>object</td><td>Introduction, personality, and character stories as plain text.</td></tr>
+              <tr><td><code>gender</code>, <code>birthplace</code>, <code>nation</code></td><td>string</td><td>Character profile information.</td></tr>
+              <tr><td><code>releaseDate</code></td><td>string</td><td>Release date, when available.</td></tr>
+              <tr><td><code>weaponName</code></td><td>string</td><td>Associated limited 5-star weapon, when listed on the weapon page.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Unavailable values use <code>"no data yet"</code>. Empty arrays or absent fields also mean the data is not available. Many records have no weapon data yet.</p>
 
-        <section class="doc-section" id="assets">
-          <div class="section-kicker">04 / MEDIA</div><h2>Assets</h2><p>Image fields contain absolute jsDelivr URLs. Use the returned value directly as an image source; there is no need to construct a path.</p>
-          <div class="asset-grid"><div class="asset-item"><code>HeadIcon</code><span>Character icon</span></div><div class="asset-item"><code>FullBody</code><span>Full-body render</span></div><div class="asset-item"><code>Banner</code><span>Character banner</span></div><div class="asset-item"><code>AltBanner</code><span>Alternate banner</span></div><div class="asset-item"><code>CardPortrait</code><span>Card portrait</span></div><div class="asset-item"><code>weaponImage</code><span>Signature weapon artwork</span></div></div>
-          <div class="code-card"><div class="code-head"><span>Use an asset URL</span><button class="copy-button" data-copy="asset-code">Copy</button></div><pre id="asset-code"><code class="language-javascript">const image = document.querySelector("img");
-image.src = phoebe.AltBanner;</code></pre></div>
-          <p class="muted small">Asset values that are not yet available are set to <code>"no data yet"</code>. Check the value before assigning it to an image element.</p>
-        </section>
+        <h3>Reading stats</h3>
+        <p>A complete record has 14 rows. Levels 20, 40, 50, 60, 70 and 80 appear twice, before and after ascension, so match on <code>level</code> and <code>ascension</code> together. Some records have incomplete stats, so handle a missing row.</p>
+        <div class="code">
+          <div class="code-head"><span>JavaScript</span><button type="button" data-copy="stats-code">Copy</button></div>
+          <pre id="stats-code"><code class="language-javascript">const maxStats = phoebe.stats?.find(row => row.level === 90 && row.ascension === 6);
+if (maxStats) console.log(maxStats.hp, maxStats.atk, maxStats.def);</code></pre>
+        </div>
 
-        <section class="doc-section" id="examples">
-          <div class="section-kicker">05 / EXPLORER</div><h2>Find a character</h2><p>Search the live index and open a character's JSON record or a direct CDN link.</p>
-          <div class="explorer"><div class="explorer-head"><input id="character-search" type="search" placeholder="Search characters..." aria-label="Search characters"><span id="result-count">Loading index…</span></div><div class="character-list" id="character-list"><div class="loading">Loading character index…</div></div></div>
-          <div class="code-card"><div class="code-head"><span>Browser / Node.js</span><button class="copy-button" data-copy="node-code">Copy</button></div><pre id="node-code"><code class="language-javascript">const response = await fetch(
-  "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/phoebe.json"
-);
-const character = await response.json();</code></pre></div>
-        </section>
+        <h3>About lore</h3>
+        <p><code>lore.Introduction</code> and <code>lore.Personality</code> are strings. Each entry in <code>lore.CharacterStories</code> has a <code>title</code>, <code>unlock</code> and <code>story</code>. Paragraphs are separated by blank lines, and a section may be absent.</p>
+      </section>
 
-        <section class="doc-section" id="availability">
-          <div class="section-kicker">06 / PROJECT INFO</div><h2>Availability &amp; attribution</h2><p>TAG is a community-maintained data project. Data availability can vary by character and by source. Verify important information against the original game or linked source material before relying on it.</p>
-          <div class="info-list"><div><span>Data delivery</span><strong>jsDelivr CDN · <code>@main</code></strong></div><div><span>Authentication</span><strong>Not required</strong></div><div><span>Public source</span><strong><a href="https://github.com/SoraichCore/tag" target="_blank" rel="noreferrer">SoraichCore/tag ↗</a></strong></div><div><span>Issues &amp; contributions</span><strong><a href="https://github.com/SoraichCore/tag/issues" target="_blank" rel="noreferrer">GitHub Issues ↗</a></strong></div></div>
-          <p class="muted small">Wuthering Waves and its related names, characters, and assets are the property of Kuro Games. TAG is an unofficial, fan-made project and is not affiliated with or endorsed by Kuro Games. Refer to the repository for source and usage information.</p>
-        </section>
-        <footer class="footer"><span>TAG <span class="muted">/ Developer documentation</span></span><a href="https://github.com/SoraichCore/tag" target="_blank" rel="noreferrer">GitHub ↗</a></footer>
-      </div>
+      <section id="assets">
+        <h2>Assets</h2>
+        <p>Image fields contain absolute jsDelivr URLs. Use the value directly as an image source.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>Image</th></tr></thead>
+            <tbody>
+              <tr><td><code>HeadIcon</code></td><td>Character icon</td></tr>
+              <tr><td><code>FullBody</code></td><td>Full-body render</td></tr>
+              <tr><td><code>Banner</code></td><td>Character banner</td></tr>
+              <tr><td><code>AltBanner</code></td><td>Alternate banner</td></tr>
+              <tr><td><code>CardPortrait</code></td><td>Card portrait</td></tr>
+              <tr><td><code>weaponImage</code></td><td>Signature weapon artwork</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Missing assets are set to <code>"no data yet"</code>, so check before using the value.</p>
+        <div class="code">
+          <div class="code-head"><span>JavaScript</span><button type="button" data-copy="asset-code">Copy</button></div>
+          <pre id="asset-code"><code class="language-javascript">if (phoebe.AltBanner && phoebe.AltBanner !== "no data yet") {
+  document.querySelector("img").src = phoebe.AltBanner;
+}</code></pre>
+        </div>
+      </section>
+
+      <section id="examples">
+        <h2>Find a character</h2>
+        <p>Search the live index and open a character's JSON record.</p>
+        <div class="explorer-head">
+          <input id="character-search" type="search" placeholder="Name, element, or weapon" aria-label="Search characters">
+          <span id="result-count">Loading…</span>
+        </div>
+        <div class="character-list" id="character-list"></div>
+      </section>
+
+      <section id="caching">
+        <h2>Caching and fallback</h2>
+        <p>jsDelivr caches files from a branch such as <code>@main</code> for about 12 hours, so a new update may not show up right away.</p>
+        <p>If the CDN is unavailable, the same files are on GitHub Raw under <code>https://raw.githubusercontent.com/SoraichCore/tag/main/</code>. The URLs inside the JSON still point to jsDelivr.</p>
+      </section>
+
+      <section id="availability">
+        <h2>Availability and attribution</h2>
+        <p>TAG is a community-maintained data project. Availability varies by character and source, so verify important information against the game or the original material.</p>
+        <p>Data is delivered through jsDelivr from <code>@main</code>. Report problems or contribute through <a href="https://github.com/SoraichCore/tag/issues" target="_blank" rel="noreferrer">GitHub Issues</a>.</p>
+        <p class="note">Lore text is collected from the <a href="https://wutheringwaves.fandom.com/" target="_blank" rel="noreferrer">Wuthering Waves Wiki on Fandom</a>, where community writing is licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer">CC BY-SA</a>. In-game text belongs to Kuro Games.</p>
+        <p class="note">Wuthering Waves and its related names, characters, and assets are the property of Kuro Games. TAG is an unofficial fan project and is not affiliated with or endorsed by Kuro Games.</p>
+      </section>
     </main>
   </div>
 </body>

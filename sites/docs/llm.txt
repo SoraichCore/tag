@@ -68,7 +68,7 @@ Each character record is a separate JSON object. Known top-level fields include:
 | `weaponType` | string | Weapon category. |
 | `stats` | array | Level, max level, ascension, HP, ATK, and DEF rows. |
 | `roleTags` | array | Combat role tags. |
-| `lore` | object | Story section references, titles, and unlock information. |
+| `lore` | object | `Introduction` and `Personality` strings, plus `CharacterStories` entries with `title`, `unlock`, and `story`. Sections may be absent. |
 | `gender`, `birthplace`, `nation` | string | Character profile information. |
 | `releaseDate` | string | Release date, when available. |
 | `weaponName` | string | Associated limited 5-star weapon, when listed on the weapon page. |
@@ -125,6 +125,8 @@ tag/
 The public repository contains generated public data and documentation. The private collection/scraping implementation is maintained separately and is not part of this public data API.
 
 ## Attribution and reliability
+
+Lore text is collected from the Wuthering Waves Wiki on Fandom (https://wutheringwaves.fandom.com/), where community writing is licensed under CC BY-SA. In-game text belongs to Kuro Games.
 
 TAG is an unofficial, fan-made project and is not affiliated with or endorsed by Kuro Games. Wuthering Waves and its related names, characters, and assets belong to Kuro Games. This guide does not grant rights to third-party game assets. Refer to the repository for source and usage information.
 
