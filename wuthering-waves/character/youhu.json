@@ -3,6 +3,7 @@
   "rarity": 4,
   "element": "Glacio",
   "weaponType": "Gauntlets",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -161,6 +162,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/youhu/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/youhu/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

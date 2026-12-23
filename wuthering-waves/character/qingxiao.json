@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Aero",
   "weaponType": "Sword",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -165,6 +166,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/qingxiao/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

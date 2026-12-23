@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Fusion",
   "weaponType": "Rectifier",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -159,6 +160,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/encore/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/encore/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

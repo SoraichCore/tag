@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Spectro",
   "weaponType": "Gauntlets",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -167,6 +168,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/zani/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/zani/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/zani/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Havoc",
   "weaponType": "Rectifier",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -169,6 +170,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cantarella/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

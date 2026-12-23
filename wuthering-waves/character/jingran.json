@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Fusion",
   "weaponType": "Broadblade",
+  "weaponName": "no data yet",
   "stats": [],
   "roleTags": [
     "Main Damage Dealer",
@@ -52,6 +53,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jingran/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

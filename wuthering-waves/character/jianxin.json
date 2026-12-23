@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Aero",
   "weaponType": "Gauntlets",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -164,6 +165,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/jianxin/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "no data yet",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

@@ -3,6 +3,7 @@
   "rarity": 4,
   "element": "Electro",
   "weaponType": "Gauntlets",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -161,6 +162,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/yuanwu/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "no data yet",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

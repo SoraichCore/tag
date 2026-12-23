@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Electro",
   "weaponType": "Pistols",
+  "weaponName": "no data yet",
   "stats": [],
   "roleTags": [
     "Concerto Efficiency",
@@ -52,6 +53,5 @@
   "Banner": "no data yet",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/rebecca/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

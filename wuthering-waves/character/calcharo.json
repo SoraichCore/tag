@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Electro",
   "weaponType": "Broadblade",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -162,6 +163,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/calcharo/banner.webp",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/calcharo/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

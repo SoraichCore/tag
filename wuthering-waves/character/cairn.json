@@ -3,6 +3,7 @@
   "rarity": "no data yet",
   "element": "no data yet",
   "weaponType": "no data yet",
+  "weaponName": "no data yet",
   "stats": [],
   "roleTags": "no data yet",
   "lore": {},
@@ -15,6 +16,5 @@
   "Banner": "no data yet",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/cairn/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

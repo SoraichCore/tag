@@ -3,6 +3,7 @@
   "rarity": 4,
   "element": "Aero",
   "weaponType": "Pistols",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -159,6 +160,5 @@
   "Banner": "no data yet",
   "AltBanner": "no data yet",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/aalto/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }

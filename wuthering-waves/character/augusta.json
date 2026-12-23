@@ -3,6 +3,7 @@
   "rarity": 5,
   "element": "Electro",
   "weaponType": "Broadblade",
+  "weaponName": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -166,6 +167,5 @@
   "Banner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/banner.webp",
   "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/alt-banner.webp",
   "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/augusta/card-portrait.webp",
-  "weaponName": "no data yet",
   "weaponImage": "no data yet"
 }
