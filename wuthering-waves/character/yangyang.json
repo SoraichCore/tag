@@ -1,6 +1,25 @@
 {
   "name": "Yangyang",
+  "rarity": 4,
+  "element": "Aero",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Traction",
+    "Resonance Liberation Regeneration"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/yangyang/head.webp",
   "FullBody": "../assets/yangyang/fullbody.webp",
-  "Banner": "../assets/yangyang/banner.webp"
+  "Banner": "../assets/yangyang/banner.webp",
+  "AltBanner": "no data yet",
+  "CardPortrait": "no data yet"
 }

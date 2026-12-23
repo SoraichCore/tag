@@ -1,7 +1,25 @@
 {
   "name": "Qiuyuan",
+  "rarity": 5,
+  "element": "Aero",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Heavy Attack Damage",
+    "Echo Skill DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "October 30, 2025",
   "HeadIcon": "../assets/qiuyuan/head.webp",
   "FullBody": "../assets/qiuyuan/fullbody.webp",
   "Banner": "../assets/qiuyuan/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/qiuyuan/card-portrait.webp"
 }

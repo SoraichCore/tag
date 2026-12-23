@@ -1,5 +1,22 @@
 {
   "name": "Chisa",
+  "rarity": 5,
+  "element": "Havoc",
+  "weaponType": "Broadblade",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Resonance Liberation Damage",
+    "Havoc Bane"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Ashinohara",
+  "nation": "Lahai-Roi",
+  "releaseDate": "November 20, 2025",
   "HeadIcon": "../assets/chisa/head.webp",
   "FullBody": "../assets/chisa/fullbody.webp",
   "Banner": "../assets/chisa/banner.webp",

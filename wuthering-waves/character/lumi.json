@@ -1,7 +1,25 @@
 {
   "name": "Lumi",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Broadblade",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Basic Attack Damage",
+    "Resonance Skill DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "December 12, 2024",
   "HeadIcon": "../assets/lumi/head.webp",
   "FullBody": "../assets/lumi/fullbody.webp",
   "Banner": "../assets/lumi/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/lumi/card-portrait.webp"
 }

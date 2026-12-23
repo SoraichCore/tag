@@ -1,7 +1,24 @@
 {
   "name": "Encore",
+  "rarity": 5,
+  "element": "Fusion",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Basic Attack Damage"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "New Federation",
+  "nation": "The Black Shores",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/encore/head.webp",
   "FullBody": "../assets/encore/fullbody.webp",
   "Banner": "../assets/encore/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/encore/card-portrait.webp"
 }

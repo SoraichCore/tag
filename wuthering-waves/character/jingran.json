@@ -1,5 +1,21 @@
 {
   "name": "Jingran",
+  "rarity": 5,
+  "element": "Fusion",
+  "weaponType": "Broadblade",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Heavy Attack Damage"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "September 10, 2026",
   "HeadIcon": "../assets/jingran/head.webp",
   "FullBody": "../assets/jingran/fullbody.webp",
   "Banner": "../assets/jingran/banner.webp",

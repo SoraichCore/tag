@@ -1,7 +1,25 @@
 {
   "name": "Jinhsi",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Broadblade",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Resonance Skill Damage",
+    "Unison"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "June 28, 2024",
   "HeadIcon": "../assets/jinhsi/head.webp",
   "FullBody": "../assets/jinhsi/fullbody.webp",
   "Banner": "../assets/jinhsi/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/jinhsi/card-portrait.webp"
 }

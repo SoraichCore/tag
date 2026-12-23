@@ -1,7 +1,27 @@
 {
   "name": "Roccia",
+  "rarity": 5,
+  "element": "Havoc",
+  "weaponType": "Gauntlets",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Heavy Attack Damage",
+    "Traction",
+    "Havoc DMG Amplification",
+    "Basic Attack DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Rinascita",
+  "nation": "Rinascita",
+  "releaseDate": "January 23, 2025",
   "HeadIcon": "../assets/roccia/head.webp",
   "FullBody": "../assets/roccia/fullbody.webp",
   "Banner": "../assets/roccia/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/roccia/card-portrait.webp"
 }

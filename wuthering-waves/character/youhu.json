@@ -1,7 +1,26 @@
 {
   "name": "Youhu",
+  "rarity": 4,
+  "element": "Glacio",
+  "weaponType": "Gauntlets",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Resonance Skill Damage",
+    "Vibration Strength Reduction",
+    "Coordinated Attack DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "October 24, 2024",
   "HeadIcon": "../assets/youhu/head.webp",
   "FullBody": "../assets/youhu/fullbody.webp",
   "Banner": "../assets/youhu/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/youhu/card-portrait.webp"
 }

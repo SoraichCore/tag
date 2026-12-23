@@ -1,7 +1,24 @@
 {
   "name": "Sanhua",
+  "rarity": 4,
+  "element": "Glacio",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Basic Attack DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/sanhua/head.webp",
   "FullBody": "../assets/sanhua/fullbody.webp",
   "Banner": "../assets/sanhua/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/sanhua/card-portrait.webp"
 }

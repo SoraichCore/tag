@@ -1,6 +1,27 @@
 {
   "name": "Rebecca",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Basic Attack Damage",
+    "Heavy Attack DMG Amplification",
+    "Tune Break Boost",
+    "Hack Response"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Unknown",
+  "nation": "Night City",
+  "releaseDate": "June 08, 2026",
   "HeadIcon": "../assets/rebecca/head.webp",
   "FullBody": "../assets/rebecca/fullbody.webp",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/rebecca/card-portrait.webp"
 }

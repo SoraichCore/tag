@@ -1,5 +1,23 @@
 {
   "name": "Hiyuki",
+  "rarity": 5,
+  "element": "Glacio",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Resonance Liberation Damage",
+    "Glacio Chafe",
+    "Glacio DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Ashinohara",
+  "nation": "Lahai-Roi",
+  "releaseDate": "April 30, 2026",
   "HeadIcon": "../assets/hiyuki/head.webp",
   "FullBody": "../assets/hiyuki/fullbody.webp",
   "Banner": "../assets/hiyuki/banner.webp",

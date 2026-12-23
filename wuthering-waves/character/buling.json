@@ -1,6 +1,25 @@
 {
   "name": "Buling",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "DMG Amplification",
+    "Electro Flare"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "The Black Shores",
+  "releaseDate": "December 11, 2025",
   "HeadIcon": "../assets/buling/head.webp",
   "FullBody": "../assets/buling/fullbody.webp",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/buling/card-portrait.webp"
 }

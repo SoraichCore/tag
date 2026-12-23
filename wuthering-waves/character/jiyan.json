@@ -1,7 +1,25 @@
 {
   "name": "Jiyan",
+  "rarity": 5,
+  "element": "Aero",
+  "weaponType": "Broadblade",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Heavy Attack Damage",
+    "Traction"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/jiyan/head.webp",
   "FullBody": "../assets/jiyan/fullbody.webp",
   "Banner": "../assets/jiyan/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/jiyan/card-portrait.webp"
 }

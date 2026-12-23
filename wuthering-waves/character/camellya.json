@@ -1,6 +1,25 @@
 {
   "name": "Camellya",
+  "rarity": 5,
+  "element": "Havoc",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Concerto Efficiency",
+    "Basic Attack Damage"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Unknown",
+  "nation": "The Black Shores",
+  "releaseDate": "November 14, 2024",
   "HeadIcon": "../assets/camellya/head.webp",
   "FullBody": "../assets/camellya/fullbody.webp",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/camellya/card-portrait.webp"
 }

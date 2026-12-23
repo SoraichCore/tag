@@ -1,5 +1,23 @@
 {
   "name": "Brant",
+  "rarity": 5,
+  "element": "Fusion",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Basic Attack Damage",
+    "Fusion DMG Amplification",
+    "Resonance Skill DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "Rinascita",
+  "nation": "no data yet",
+  "releaseDate": "March 06, 2025",
   "HeadIcon": "../assets/brant/head.webp",
   "FullBody": "../assets/brant/fullbody.webp",
   "Banner": "../assets/brant/banner.webp",

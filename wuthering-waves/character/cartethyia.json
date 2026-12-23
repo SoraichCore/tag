@@ -1,5 +1,23 @@
 {
   "name": "Cartethyia",
+  "rarity": 5,
+  "element": "Aero",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Aero Erosion",
+    "Aero DMG Amplification",
+    "Traction"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Rinascita",
+  "nation": "Rinascita",
+  "releaseDate": "June 12, 2025",
   "HeadIcon": "../assets/cartethyia/head.webp",
   "FullBody": "../assets/cartethyia/fullbody.webp",
   "Banner": "../assets/cartethyia/banner.webp",

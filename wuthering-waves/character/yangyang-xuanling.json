@@ -1,5 +1,23 @@
 {
   "name": "Yangyang: Xuanling",
+  "rarity": 5,
+  "element": "Havoc",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Heavy Attack Damage",
+    "Havoc Bane",
+    "Traction"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "July 10, 2026",
   "HeadIcon": "../assets/yangyang-xuanling/head.webp",
   "FullBody": "../assets/yangyang-xuanling/fullbody.webp",
   "Banner": "../assets/yangyang-xuanling/banner.webp",

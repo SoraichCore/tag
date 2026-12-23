@@ -1,5 +1,23 @@
 {
   "name": "Lupa",
+  "rarity": 5,
+  "element": "Fusion",
+  "weaponType": "Broadblade",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Resonance Liberation Damage",
+    "Fusion DMG Amplification",
+    "Basic Attack DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "no data yet",
+  "birthplace": "Rinascita",
+  "nation": "Rinascita",
+  "releaseDate": "July 03, 2025",
   "HeadIcon": "../assets/lupa/head.webp",
   "FullBody": "../assets/lupa/fullbody.webp",
   "Banner": "../assets/lupa/banner.webp",

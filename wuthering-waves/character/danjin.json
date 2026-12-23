@@ -1,7 +1,24 @@
 {
   "name": "Danjin",
+  "rarity": 4,
+  "element": "Havoc",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Havoc DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/danjin/head.webp",
   "FullBody": "../assets/danjin/fullbody.webp",
   "Banner": "../assets/danjin/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/danjin/card-portrait.webp"
 }

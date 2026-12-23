@@ -1,5 +1,21 @@
 {
   "name": "Galbrena",
+  "rarity": 5,
+  "element": "Fusion",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Heavy Attack Damage"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Rinascita",
+  "nation": "The Black Shores",
+  "releaseDate": "October 09, 2025",
   "HeadIcon": "../assets/galbrena/head.webp",
   "FullBody": "../assets/galbrena/fullbody.webp",
   "Banner": "../assets/galbrena/banner.webp",

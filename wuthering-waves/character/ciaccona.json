@@ -1,5 +1,22 @@
 {
   "name": "Ciaccona",
+  "rarity": 5,
+  "element": "Aero",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Traction",
+    "Aero Erosion"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Rinascita",
+  "nation": "Rinascita",
+  "releaseDate": "May 22, 2025",
   "HeadIcon": "../assets/ciaccona/head.webp",
   "FullBody": "../assets/ciaccona/fullbody.webp",
   "Banner": "../assets/ciaccona/banner.webp",

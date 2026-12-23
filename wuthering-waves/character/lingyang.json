@@ -1,7 +1,23 @@
 {
   "name": "Lingyang",
+  "rarity": 5,
+  "element": "Glacio",
+  "weaponType": "Gauntlets",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/lingyang/head.webp",
   "FullBody": "../assets/lingyang/fullbody.webp",
   "Banner": "../assets/lingyang/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/lingyang/card-portrait.webp"
 }

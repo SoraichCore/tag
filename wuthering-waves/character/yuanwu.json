@@ -1,6 +1,26 @@
 {
   "name": "Yuanwu",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Gauntlets",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Coordinated Attack",
+    "Interruption Resistance Boost",
+    "Vibration Strength Reduction"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/yuanwu/head.webp",
   "FullBody": "../assets/yuanwu/fullbody.webp",
-  "Banner": "../assets/yuanwu/banner.webp"
+  "Banner": "../assets/yuanwu/banner.webp",
+  "AltBanner": "no data yet",
+  "CardPortrait": "no data yet"
 }

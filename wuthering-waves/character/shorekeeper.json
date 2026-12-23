@@ -1,7 +1,25 @@
 {
   "name": "Shorekeeper",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Traction",
+    "DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "The Black Shores",
+  "nation": "The Black Shores",
+  "releaseDate": "September 29, 2024",
   "HeadIcon": "../assets/shorekeeper/head.webp",
   "FullBody": "../assets/shorekeeper/fullbody.webp",
   "Banner": "../assets/shorekeeper/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/shorekeeper/card-portrait.webp"
 }

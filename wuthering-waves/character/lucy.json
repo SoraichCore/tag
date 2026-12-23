@@ -1,6 +1,26 @@
 {
   "name": "Lucy",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Heavy Attack Damage",
+    "Basic Attack DMG Amplification",
+    "Hack Response"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Unknown",
+  "nation": "Night City",
+  "releaseDate": "June 08, 2026",
   "HeadIcon": "../assets/lucy/head.webp",
   "FullBody": "../assets/lucy/fullbody.webp",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/lucy/card-portrait.webp"
 }

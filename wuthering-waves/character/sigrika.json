@@ -1,5 +1,22 @@
 {
   "name": "Sigrika",
+  "rarity": 5,
+  "element": "Aero",
+  "weaponType": "Gauntlets",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Traction",
+    "Echo Skill Damage"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Roya Frostlands",
+  "nation": "Lahai-Roi",
+  "releaseDate": "March 19, 2026",
   "HeadIcon": "../assets/sigrika/head.webp",
   "FullBody": "../assets/sigrika/fullbody.webp",
   "Banner": "../assets/sigrika/banner.webp",

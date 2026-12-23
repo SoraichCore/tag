@@ -1,5 +1,23 @@
 {
   "name": "Zani",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Gauntlets",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Heavy Attack Damage",
+    "Spectro DMG Amplification",
+    "Spectro Frazzle"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Rinascita",
+  "nation": "Rinascita",
+  "releaseDate": "April 29, 2025",
   "HeadIcon": "../assets/zani/head.webp",
   "FullBody": "../assets/zani/fullbody.webp",
   "Banner": "../assets/zani/banner.webp",

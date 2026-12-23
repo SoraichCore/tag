@@ -1,7 +1,26 @@
 {
   "name": "Changli",
+  "rarity": 5,
+  "element": "Fusion",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Resonance Skill Damage",
+    "Fusion DMG Amplification",
+    "Resonance Liberation DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "July 22, 2024",
   "HeadIcon": "../assets/changli/head.webp",
   "FullBody": "../assets/changli/fullbody.webp",
   "Banner": "../assets/changli/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/changli/card-portrait.webp"
 }

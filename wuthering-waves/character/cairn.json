@@ -1,5 +1,21 @@
 {
   "name": "Cairn",
+  "rarity": "no data yet",
+  "element": "no data yet",
+  "weaponType": "no data yet",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": "no data yet",
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "no data yet",
+  "nation": "New Federation",
+  "releaseDate": "no data yet",
   "HeadIcon": "../assets/cairn/head.webp",
+  "FullBody": "no data yet",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/cairn/card-portrait.webp"
 }

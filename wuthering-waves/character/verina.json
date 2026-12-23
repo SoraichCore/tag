@@ -1,7 +1,25 @@
 {
   "name": "Verina",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Coordinated Attack",
+    "DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "New Federation",
+  "nation": "no data yet",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/verina/head.webp",
   "FullBody": "../assets/verina/fullbody.webp",
   "Banner": "../assets/verina/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/verina/card-portrait.webp"
 }

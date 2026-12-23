@@ -1,7 +1,28 @@
 {
   "name": "Zhezhi",
+  "rarity": 5,
+  "element": "Glacio",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Basic Attack Damage",
+    "Coordinated Attack",
+    "Glacio DMG Amplification",
+    "Resonance Skill DMG Amplification",
+    "Resonance Liberation Regeneration"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "August 15, 2024",
   "HeadIcon": "../assets/zhezhi/head.webp",
   "FullBody": "../assets/zhezhi/fullbody.webp",
   "Banner": "../assets/zhezhi/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/zhezhi/card-portrait.webp"
 }

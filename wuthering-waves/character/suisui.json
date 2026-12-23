@@ -1,5 +1,22 @@
 {
   "name": "Suisui",
+  "rarity": 5,
+  "element": "Glacio",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "DMG Amplification",
+    "Glacio Chafe"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "July 30, 2026",
   "HeadIcon": "../assets/suisui/head.webp",
   "FullBody": "../assets/suisui/fullbody.webp",
   "Banner": "../assets/suisui/banner.webp",

@@ -1,5 +1,23 @@
 {
   "name": "Iuno",
+  "rarity": 5,
+  "element": "Aero",
+  "weaponType": "Gauntlets",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Concerto Efficiency",
+    "Resonance Liberation Damage",
+    "Heavy Attack DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "no data yet",
+  "nation": "Rinascita",
+  "releaseDate": "September 17, 2025",
   "HeadIcon": "../assets/iuno/head.webp",
   "FullBody": "../assets/iuno/fullbody.webp",
   "Banner": "../assets/iuno/banner.webp",

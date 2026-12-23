@@ -1,5 +1,21 @@
 {
   "name": "I.YA",
+  "rarity": "no data yet",
+  "element": "no data yet",
+  "weaponType": "no data yet",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": "no data yet",
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "no data yet",
+  "nation": "New Federation",
+  "releaseDate": "no data yet",
   "HeadIcon": "../assets/i-ya/head.webp",
+  "FullBody": "no data yet",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/i-ya/card-portrait.webp"
 }

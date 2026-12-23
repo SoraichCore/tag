@@ -1,5 +1,22 @@
 {
   "name": "Lily",
+  "rarity": 5,
+  "element": "Spectro",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Traction",
+    "DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Federated Cities",
+  "nation": "New Federation",
+  "releaseDate": "November 12, 2026",
   "HeadIcon": "../assets/lily/head.webp",
   "FullBody": "../assets/lily/fullbody.webp",
   "Banner": "../assets/lily/banner.webp",

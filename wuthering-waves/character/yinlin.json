@@ -1,5 +1,27 @@
 {
   "name": "Yinlin",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Resonance Skill Damage",
+    "Coordinated Attack",
+    "Electro DMG Amplification",
+    "Resonance Liberation DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "June 06, 2024",
   "HeadIcon": "../assets/yinlin/head.webp",
-  "FullBody": "../assets/yinlin/fullbody.webp"
+  "FullBody": "../assets/yinlin/fullbody.webp",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
+  "CardPortrait": "no data yet"
 }

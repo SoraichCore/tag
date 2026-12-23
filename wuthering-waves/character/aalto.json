@@ -1,6 +1,24 @@
 {
   "name": "Aalto",
+  "rarity": 4,
+  "element": "Aero",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Aero DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "New Federation",
+  "nation": "The Black Shores",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/aalto/head.webp",
   "FullBody": "../assets/aalto/fullbody.webp",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/aalto/card-portrait.webp"
 }

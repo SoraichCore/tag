@@ -1,7 +1,24 @@
 {
   "name": "Carlotta",
+  "rarity": 5,
+  "element": "Glacio",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Resonance Skill Damage"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Ragunna",
+  "nation": "Rinascita",
+  "releaseDate": "January 02, 2025",
   "HeadIcon": "../assets/carlotta/head.webp",
   "FullBody": "../assets/carlotta/fullbody.webp",
   "Banner": "../assets/carlotta/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/carlotta/card-portrait.webp"
 }

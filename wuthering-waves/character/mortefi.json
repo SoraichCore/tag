@@ -1,7 +1,26 @@
 {
   "name": "Mortefi",
+  "rarity": 4,
+  "element": "Fusion",
+  "weaponType": "Pistols",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Concerto Efficiency",
+    "Resonance Liberation Damage",
+    "Coordinated Attack",
+    "Heavy Attack DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Male",
+  "birthplace": "New Federation",
+  "nation": "no data yet",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/mortefi/head.webp",
   "FullBody": "../assets/mortefi/fullbody.webp",
   "Banner": "../assets/mortefi/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/mortefi/card-portrait.webp"
 }

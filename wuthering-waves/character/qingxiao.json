@@ -1,5 +1,21 @@
 {
   "name": "Qingxiao",
+  "rarity": 5,
+  "element": "Aero",
+  "weaponType": "Sword",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Main Damage Dealer",
+    "Tune Strain Response"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "August 20, 2026",
   "HeadIcon": "../assets/qingxiao/head.webp",
   "FullBody": "../assets/qingxiao/fullbody.webp",
   "Banner": "../assets/qingxiao/banner.webp",

@@ -1,5 +1,25 @@
 {
   "name": "Taoqi",
+  "rarity": 4,
+  "element": "Havoc",
+  "weaponType": "Broadblade",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Resonance Liberation Damage",
+    "Resonance Skill DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/taoqi/head.webp",
-  "FullBody": "../assets/taoqi/fullbody.webp"
+  "FullBody": "../assets/taoqi/fullbody.webp",
+  "Banner": "no data yet",
+  "AltBanner": "no data yet",
+  "CardPortrait": "no data yet"
 }

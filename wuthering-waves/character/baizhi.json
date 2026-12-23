@@ -1,7 +1,25 @@
 {
   "name": "Baizhi",
+  "rarity": 4,
+  "element": "Glacio",
+  "weaponType": "Rectifier",
+  "baseHp": "no data yet",
+  "baseAtk": "no data yet",
+  "baseDef": "no data yet",
+  "releasePatch": "no data yet",
+  "roleTags": [
+    "Support and Healer",
+    "Coordinated Attack",
+    "DMG Amplification"
+  ],
+  "lore": "no data yet",
+  "gender": "Female",
+  "birthplace": "Huanglong",
+  "nation": "Huanglong",
+  "releaseDate": "May 23, 2024",
   "HeadIcon": "../assets/baizhi/head.webp",
   "FullBody": "../assets/baizhi/fullbody.webp",
   "Banner": "../assets/baizhi/banner.webp",
+  "AltBanner": "no data yet",
   "CardPortrait": "../assets/baizhi/card-portrait.webp"
 }
