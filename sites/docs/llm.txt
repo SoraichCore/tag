@@ -1,0 +1,128 @@
+# TAG — LLM Project Guide
+
+> Machine-readable overview of the public TAG data repository and its documentation site.
+
+## Project
+
+TAG is a community-maintained collection of game data and related assets. This repository is the public data source. The documentation site explains how to discover and consume the published data.
+
+- Documentation: https://soraichcore.github.io/tag/
+- Public repository: https://github.com/SoraichCore/tag
+- Issues: https://github.com/SoraichCore/tag/issues
+- Currently documented dataset: Wuthering Waves character data
+- Formats: static JSON and image assets
+- Delivery: jsDelivr CDN
+- Authentication: no API key or GitHub token is required for public CDN files
+
+## Usage rules
+
+1. Start with the game-specific index; do not guess filenames.
+2. Read each character's `dataUrl` from the index and fetch that URL directly.
+3. Image fields contain absolute CDN URLs. Use their values directly; do not construct asset paths.
+4. Check for the string `no data yet` before treating a field as a usable value or URL.
+5. Optional metadata can be absent. Never infer missing game data.
+6. The `@main` CDN path follows the latest published repository content and is not an immutable version.
+7. Data may be incomplete or vary by character. Verify important information against the game or original source material.
+
+## Wuthering Waves endpoints
+
+Base CDN URL: `https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/`
+
+Character index: `https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json`
+
+Character record pattern: `https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/{slug}.json`
+
+Asset pattern: `https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/{slug}/{asset-file}.webp`
+
+Prefer the absolute `dataUrl` and asset URLs returned by JSON over constructing URLs from these patterns.
+
+## Index structure
+
+The index is a JSON object with these known fields:
+
+- `version`: index format version.
+- `updatedAt`: timestamp for the published data update.
+- `totalCharacters`: number of character entries.
+- `expectedCharacters`: expected number of entries for the current collection.
+- `characters`: array of character summary records.
+
+Known summary fields:
+
+- `name`: display name.
+- `slug`: URL-safe identifier.
+- `status`: availability status, commonly `Released` or `Upcoming`.
+- `dataUrl`: absolute URL of the character JSON record.
+- `rarity`, `element`, `weaponType`: optional character metadata.
+
+Optional summary fields may be absent when no confirmed value is available.
+
+## Character records
+
+Each character record is a separate JSON object. Known top-level fields include:
+
+| Field | Shape | Meaning |
+| --- | --- | --- |
+| `name` | string | Character display name. |
+| `rarity` | number | Character rarity, when available. |
+| `element` | string | Resonance attribute. |
+| `weaponType` | string | Weapon category. |
+| `stats` | array | Level, max level, ascension, HP, ATK, and DEF rows. |
+| `roleTags` | array | Combat role tags. |
+| `lore` | object | Story section references, titles, and unlock information. |
+| `gender`, `birthplace`, `nation` | string | Character profile information. |
+| `releaseDate` | string | Release date, when available. |
+
+This is a list of known fields, not a guarantee that every record contains every field. Inspect an actual character JSON object for its current shape and nested structures. Do not assume undocumented nested keys.
+
+## Asset fields
+
+- `HeadIcon`: character icon.
+- `FullBody`: full-body render.
+- `Banner`: character banner.
+- `AltBanner`: alternate banner.
+- `CardPortrait`: card portrait.
+
+These fields contain absolute jsDelivr URLs when available. An unavailable asset may be represented by `no data yet`.
+
+## JavaScript example
+
+```js
+const INDEX_URL = "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/index.json";
+const indexResponse = await fetch(INDEX_URL);
+if (!indexResponse.ok) throw new Error(`Index request failed: ${indexResponse.status}`);
+const index = await indexResponse.json();
+
+const entry = index.characters.find(character => character.slug === "phoebe");
+if (!entry) throw new Error("Character not found in the index");
+
+const response = await fetch(entry.dataUrl);
+if (!response.ok) throw new Error(`Character request failed: ${response.status}`);
+const character = await response.json();
+
+if (character.AltBanner && character.AltBanner !== "no data yet") {
+  console.log(character.AltBanner);
+}
+```
+
+## Repository layout
+
+```text
+tag/
+├── wuthering-waves/
+│   ├── index.json
+│   ├── character/{slug}.json
+│   └── assets/{slug}/*.webp
+└── sites/docs/
+    ├── index.html
+    ├── styles.css
+    ├── app.js
+    └── llm.txt
+```
+
+The public repository contains generated public data and documentation. The private collection/scraping implementation is maintained separately and is not part of this public data API.
+
+## Attribution and reliability
+
+TAG is an unofficial, fan-made project and is not affiliated with or endorsed by Kuro Games. Wuthering Waves and its related names, characters, and assets belong to Kuro Games. This guide does not grant rights to third-party game assets. Refer to the repository for source and usage information.
+
+The dataset and documentation can change as new data is published. Treat live JSON files as the source of truth for current values and field availability.

@@ -3,9 +3,6 @@
   "rarity": 5,
   "element": "Fusion",
   "weaponType": "Broadblade",
-  "baseHp": "no data yet",
-  "baseAtk": "no data yet",
-  "baseDef": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -120,7 +117,6 @@
       "def": 1185.53
     }
   ],
-  "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
     "Resonance Liberation Damage",

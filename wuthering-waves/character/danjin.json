@@ -3,9 +3,6 @@
   "rarity": 4,
   "element": "Havoc",
   "weaponType": "Sword",
-  "baseHp": "no data yet",
-  "baseAtk": "no data yet",
-  "baseDef": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -120,7 +117,6 @@
       "def": 1148.87
     }
   ],
-  "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
     "Havoc DMG Amplification"

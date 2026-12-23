@@ -3,9 +3,6 @@
   "rarity": 5,
   "element": "Havoc",
   "weaponType": "Rectifier",
-  "baseHp": "no data yet",
-  "baseAtk": "no data yet",
-  "baseDef": "no data yet",
   "stats": [
     {
       "level": 1,
@@ -120,7 +117,6 @@
       "def": 1099.98
     }
   ],
-  "releasePatch": "no data yet",
   "roleTags": [
     "Support and Healer",
     "Concerto Efficiency",

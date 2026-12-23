@@ -4,6 +4,11 @@
 
 This repository serves as the public database for TAG. Data is organized by game and made available in simple, reusable formats for applications and other projects.
 
+## Documentation
+
+Visit the [TAG documentation](https://soraichcore.github.io/tag/) for API usage, data structure references, and live character discovery.
+
+
 ## Using the data
 
 Wuthering Waves data is available through jsDelivr. Start with the character index to discover available records:

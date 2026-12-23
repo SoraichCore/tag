@@ -3,11 +3,7 @@
   "rarity": 5,
   "element": "Electro",
   "weaponType": "Pistols",
-  "baseHp": "no data yet",
-  "baseAtk": "no data yet",
-  "baseDef": "no data yet",
   "stats": [],
-  "releasePatch": "no data yet",
   "roleTags": [
     "Concerto Efficiency",
     "Basic Attack Damage",
