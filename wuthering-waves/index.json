@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:12:35Z",
-  "totalCharacters": 65,
-  "expectedCharacters": 65,
+  "updatedAt": "2026-12-29T06:56:18Z",
+  "totalCharacters": 66,
+  "expectedCharacters": 66,
   "characters": [
     {
       "name": "Aalto",
@@ -21,6 +21,13 @@
       "rarity": 5,
       "element": "Fusion",
       "weaponType": "Sword"
+    },
+    {
+      "name": "Amethyst",
+      "slug": "amethyst",
+      "status": "Upcoming",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/amethyst.json",
+      "rarity": 5
     },
     {
       "name": "Anna",
