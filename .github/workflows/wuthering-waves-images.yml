@@ -97,3 +97,16 @@ jobs:
             git commit -m "data: update Wuthering Waves character images"
             git push
           fi
+
+      - name: Persist revision cache
+        run: |
+          git -C tag-script config user.name "github-actions[bot]"
+          git -C tag-script config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C tag-script add snapshots/wuthering_waves/revisions.json
+          if git -C tag-script diff --cached --quiet; then
+            echo "Revision cache is unchanged."
+          else
+            git -C tag-script commit -m "data: update Wuthering Waves revision cache"
+            git -C tag-script pull --rebase --autostash
+            git -C tag-script push origin HEAD:main
+          fi

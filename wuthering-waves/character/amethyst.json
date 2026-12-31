@@ -14,7 +14,7 @@
   "HeadIcon": "no data yet",
   "FullBody": "no data yet",
   "Banner": "no data yet",
-  "AltBanner": "no data yet",
-  "CardPortrait": "no data yet",
+  "AltBanner": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/amethyst/alt-banner.webp",
+  "CardPortrait": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/assets/amethyst/card-portrait.webp",
   "weaponImage": "no data yet"
 }
