@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:18:18Z",
+  "updatedAt": "2027-01-02T16:06:23Z",
   "totalCharacters": 66,
   "expectedCharacters": 66,
   "characters": [
@@ -27,7 +27,9 @@
       "slug": "amethyst",
       "status": "Upcoming",
       "dataUrl": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/amethyst.json",
-      "rarity": 5
+      "rarity": 5,
+      "element": "Glacio",
+      "weaponType": "Broadblade"
     },
     {
       "name": "Anna",
