@@ -30,7 +30,7 @@ The `@main` URLs follow the latest published data. A GitHub Raw URL can be used 
 <!-- WUWA_DATA_SUMMARY_START -->
 ## Wuthering Waves data summary
 
-<sub>Automatically generated · Last updated: 2027-01-01 10:59 UTC</sub>
+<sub>Automatically generated · Last updated: 2027-01-02 10:18 UTC</sub>
 
 | Metric | Count |
 | --- | ---: |
